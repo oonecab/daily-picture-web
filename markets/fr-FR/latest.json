@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "fr-FR",
-  "fetchedAt": "2026-11-28T03:19:03.635Z",
+  "fetchedAt": "2026-11-29T02:04:10.428Z",
   "images": [
+    {
+      "id": "OHR.SommaroyBridge_FR-FR5240113681",
+      "market": "fr-FR",
+      "date": "2026-11-29",
+      "title": "Effleurant la mer",
+      "description": "Pont de Sommarøy vue du ciel, Tromso, Norvège",
+      "credit": "© Roberto Moiola/Sysaworld/Getty Images",
+      "copyright": "Pont de Sommarøy vue du ciel, Tromso, Norvège (© Roberto Moiola/Sysaworld/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Sommar%C3%B8y+Norv%C3%A8ge&form=hpcapt&filters=HpDate%3a%2220261128_2300%22",
+      "originalDate": "20261128",
+      "fullStartDate": "202611282300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.VltavaPrague_FR-FR4286783845",
       "market": "fr-FR",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=azal%C3%A9e&form=hpcapt&filters=HpDate%3a%2220261114_2300%22",
       "originalDate": "20261114",
       "fullStartDate": "202611142300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.BlueHK_FR-FR2342913478",
-      "market": "fr-FR",
-      "date": "2026-11-14",
-      "title": "Les yeux rivés vers le haut",
-      "description": "Port Victoria, Hong Kong, Chine",
-      "credit": "© Juan Romero/Cavan Images",
-      "copyright": "Port Victoria, Hong Kong, Chine (© Juan Romero/Cavan Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Port+Victoria+Hong+Kong&form=hpcapt&filters=HpDate%3a%2220261113_2300%22",
-      "originalDate": "20261113",
-      "fullStartDate": "202611132300",
       "wallpaper": true
     }
   ]

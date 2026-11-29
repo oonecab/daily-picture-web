@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "ja-JP",
-  "fetchedAt": "2026-11-28T03:19:03.508Z",
+  "fetchedAt": "2026-11-29T02:04:10.311Z",
   "images": [
+    {
+      "id": "OHR.SommaroyBridge_JA-JP5698715932",
+      "market": "ja-JP",
+      "date": "2026-11-29",
+      "title": "海を渡る一本の橋",
+      "description": "上空から見たソマロイ橋、トロムソ、ノルウェー",
+      "credit": "© Roberto Moiola/Sysaworld/Getty Images",
+      "copyright": "上空から見たソマロイ橋、トロムソ、ノルウェー (© Roberto Moiola/Sysaworld/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E3%82%BD%E3%83%9E%E3%83%AD%E3%82%A4+%E3%83%8E%E3%83%AB%E3%82%A6%E3%82%A7%E3%83%BC&form=hpcapt&filters=HpDate%3a%2220261128_1500%22",
+      "originalDate": "20261128",
+      "fullStartDate": "202611281500",
+      "wallpaper": true
+    },
     {
       "id": "OHR.VltavaPrague_JA-JP5027997170",
       "market": "ja-JP",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E3%83%84%E3%83%84%E3%82%B8&form=hpcapt&filters=HpDate%3a%2220261114_1500%22",
       "originalDate": "20261114",
       "fullStartDate": "202611141500",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.BlueHK_JA-JP0477081186",
-      "market": "ja-JP",
-      "date": "2026-11-14",
-      "title": "上へ上へと伸びる街",
-      "description": "ビクトリア・ハーバー、香港、中国",
-      "credit": "© Juan Romero/Cavan Images",
-      "copyright": "ビクトリア・ハーバー、香港、中国 (© Juan Romero/Cavan Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E3%83%93%E3%82%AF%E3%83%88%E3%83%AA%E3%82%A2%E3%83%BB%E3%83%8F%E3%83%BC%E3%83%90%E3%83%BC+%E9%A6%99%E6%B8%AF&form=hpcapt&filters=HpDate%3a%2220261113_1500%22",
-      "originalDate": "20261113",
-      "fullStartDate": "202611131500",
       "wallpaper": true
     }
   ]

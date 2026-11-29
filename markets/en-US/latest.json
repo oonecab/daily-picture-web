@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-US",
-  "fetchedAt": "2026-11-28T03:19:03.382Z",
+  "fetchedAt": "2026-11-29T02:04:10.191Z",
   "images": [
+    {
+      "id": "OHR.VltavaPrague_EN-US6068116977",
+      "market": "en-US",
+      "date": "2026-11-28",
+      "title": "Bridges through time",
+      "description": "Old town and Vltava River, Prague, Czechia",
+      "credit": "© Lara_Uhryn/Getty Images",
+      "copyright": "Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Prague+bridges&form=hpcapt&filters=HpDate%3a%2220261128_0800%22",
+      "originalDate": "20261128",
+      "fullStartDate": "202611280800",
+      "wallpaper": true
+    },
     {
       "id": "OHR.FaceCanyon_EN-US6254374163",
       "market": "en-US",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Victoria+Harbour+Hong+Kong&form=hpcapt&filters=HpDate%3a%2220261114_0800%22",
       "originalDate": "20261114",
       "fullStartDate": "202611140800",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.AbrahamCanada_EN-US3455540217",
-      "market": "en-US",
-      "date": "2026-11-13",
-      "title": "Hidden depths",
-      "description": "Abraham Lake in Alberta, Canada",
-      "credit": "© Guang Cao/Getty Images",
-      "copyright": "Abraham Lake in Alberta, Canada (© Guang Cao/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Abraham+Lake+Alberta&form=hpcapt&filters=HpDate%3a%2220261113_0800%22",
-      "originalDate": "20261113",
-      "fullStartDate": "202611130800",
       "wallpaper": true
     }
   ]

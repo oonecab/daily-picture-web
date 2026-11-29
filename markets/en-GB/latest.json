@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-GB",
-  "fetchedAt": "2026-11-28T03:19:03.445Z",
+  "fetchedAt": "2026-11-29T02:04:10.250Z",
   "images": [
+    {
+      "id": "OHR.SommaroyBridge_EN-GB9867775795",
+      "market": "en-GB",
+      "date": "2026-11-29",
+      "title": "Skimming the sea",
+      "description": "Sommarøy Bridge from above, Tromso, Norway",
+      "credit": "© Roberto Moiola/Sysaworld/Getty Images",
+      "copyright": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Sommar%C3%B8y+Norway&form=hpcapt&filters=HpDate%3a%2220261129_0000%22",
+      "originalDate": "20261129",
+      "fullStartDate": "202611290000",
+      "wallpaper": true
+    },
     {
       "id": "OHR.VltavaPrague_EN-GB9335121200",
       "market": "en-GB",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=azaleas&form=hpcapt&filters=HpDate%3a%2220261115_0000%22",
       "originalDate": "20261115",
       "fullStartDate": "202611150000",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.BlueHK_EN-GB3274323919",
-      "market": "en-GB",
-      "date": "2026-11-14",
-      "title": "The only way is up",
-      "description": "Victoria Harbour, Hong Kong, China",
-      "credit": "© Juan Romero/Cavan Images",
-      "copyright": "Victoria Harbour, Hong Kong, China (© Juan Romero/Cavan Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Victoria+Harbour+Hong+Kong&form=hpcapt&filters=HpDate%3a%2220261114_0000%22",
-      "originalDate": "20261114",
-      "fullStartDate": "202611140000",
       "wallpaper": true
     }
   ]
