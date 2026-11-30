@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-11-29T02:04:10.370Z",
+  "fetchedAt": "2026-11-30T02:43:09.803Z",
   "images": [
+    {
+      "id": "OHR.QuiraingSkye_DE-DE2362722760",
+      "market": "de-DE",
+      "date": "2026-11-30",
+      "title": "Landschaft in Bewegung",
+      "description": "Der Quiraing, Trotternish, Isle of Skye, Schottland",
+      "credit": "© Matt Anderson Photography/Getty Images",
+      "copyright": "Der Quiraing, Trotternish, Isle of Skye, Schottland (© Matt Anderson Photography/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Sankt-Andreas-Tag&form=hpcapt&filters=HpDate%3a%2220261129_2300%22",
+      "originalDate": "20261129",
+      "fullStartDate": "202611292300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.SommaroyBridge_DE-DE0389158683",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Gila+Cliff+Dwellings+National+Monument&form=hpcapt&filters=HpDate%3a%2220261115_2300%22",
       "originalDate": "20261115",
       "fullStartDate": "202611152300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.FirstFrost_DE-DE6574553682",
-      "market": "de-DE",
-      "date": "2026-11-15",
-      "title": "Frostige Blätter",
-      "description": "Gefrorene Azalee mit roten Blättern",
-      "credit": "© avoferten/Shutterstock",
-      "copyright": "Gefrorene Azalee mit roten Blättern (© avoferten/Shutterstock)",
-      "sourceUrl": "https://www.bing.com/search?q=Azaleen&form=hpcapt&filters=HpDate%3a%2220261114_2300%22",
-      "originalDate": "20261114",
-      "fullStartDate": "202611142300",
       "wallpaper": true
     }
   ]
