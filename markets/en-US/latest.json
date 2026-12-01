@@ -1,8 +1,34 @@
 {
   "schemaVersion": 1,
   "market": "en-US",
-  "fetchedAt": "2026-11-30T02:43:09.710Z",
+  "fetchedAt": "2026-12-01T09:56:13.696Z",
   "images": [
+    {
+      "id": "OHR.EmperorAntarctica_EN-US6872270978",
+      "market": "en-US",
+      "date": "2026-12-01",
+      "title": "Home of the emperors",
+      "description": "Emperor penguins, Queen Maud Land, Antarctica",
+      "credit": "© Stefan Christmann/Nature Picture Library",
+      "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
+      "sourceUrl": "https://www.bing.com/search?q=Antarctica+Day&form=hpcapt&filters=HpDate%3a%2220261201_0800%22",
+      "originalDate": "20261201",
+      "fullStartDate": "202612010800",
+      "wallpaper": true
+    },
+    {
+      "id": "OHR.QuiraingSkye_EN-US6751305839",
+      "market": "en-US",
+      "date": "2026-11-30",
+      "title": "Skye's sliding landscape",
+      "description": "The Quiraing, Trotternish, Isle of Skye, Scotland",
+      "credit": "© Matt Anderson Photography/Getty Images",
+      "copyright": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=St+Andrew%27s+Day&form=hpcapt&filters=HpDate%3a%2220261130_0800%22",
+      "originalDate": "20261130",
+      "fullStartDate": "202611300800",
+      "wallpaper": true
+    },
     {
       "id": "OHR.SommaroyBridge_EN-US6643887924",
       "market": "en-US",
@@ -170,32 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Take+a+Hike+Day&form=hpcapt&filters=HpDate%3a%2220261117_0800%22",
       "originalDate": "20261117",
       "fullStartDate": "202611170800",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.GilaCliff_EN-US2139490645",
-      "market": "en-US",
-      "date": "2026-11-16",
-      "title": "Built to last",
-      "description": "Gila Cliff Dwellings National Monument, New Mexico",
-      "credit": "© Chiara Salvadori/Getty Images",
-      "copyright": "Gila Cliff Dwellings National Monument, New Mexico (© Chiara Salvadori/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Gila+Cliff+Dwellings+National+Monument&form=hpcapt&filters=HpDate%3a%2220261116_0800%22",
-      "originalDate": "20261116",
-      "fullStartDate": "202611160800",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.FirstFrost_EN-US8881008245",
-      "market": "en-US",
-      "date": "2026-11-15",
-      "title": "Frosty foliage",
-      "description": "Frozen azalea with red leaves",
-      "credit": "© avoferten/Shutterstock",
-      "copyright": "Frozen azalea with red leaves (© avoferten/Shutterstock)",
-      "sourceUrl": "https://www.bing.com/search?q=azaleas&form=hpcapt&filters=HpDate%3a%2220261115_0800%22",
-      "originalDate": "20261115",
-      "fullStartDate": "202611150800",
       "wallpaper": true
     }
   ]

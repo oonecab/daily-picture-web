@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "ja-JP",
-  "fetchedAt": "2026-11-30T02:43:09.773Z",
+  "fetchedAt": "2026-12-01T09:56:13.794Z",
   "images": [
+    {
+      "id": "OHR.EmperorAntarctica_JA-JP6380186191",
+      "market": "ja-JP",
+      "date": "2026-12-01",
+      "title": "氷の大地に暮らす皇帝たち",
+      "description": "コウテイペンギン、クイーンモードランド、南極",
+      "credit": "© Stefan Christmann/Nature Picture Library",
+      "copyright": "コウテイペンギン、クイーンモードランド、南極 (© Stefan Christmann/Nature Picture Library)",
+      "sourceUrl": "https://www.bing.com/search?q=%E3%82%B3%E3%82%A6%E3%83%86%E3%82%A4%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3&form=hpcapt&filters=HpDate%3a%2220261130_1500%22",
+      "originalDate": "20261130",
+      "fullStartDate": "202611301500",
+      "wallpaper": true
+    },
     {
       "id": "OHR.QuiraingSkye_JA-JP6082295235",
       "market": "ja-JP",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E3%82%B0%E3%83%AC%E3%82%A4%E3%82%B7%E3%83%A3%E3%83%BC%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92&form=hpcapt&filters=HpDate%3a%2220261116_1500%22",
       "originalDate": "20261116",
       "fullStartDate": "202611161500",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.GilaCliff_JA-JP2766300250",
-      "market": "ja-JP",
-      "date": "2026-11-16",
-      "title": "時を超える崖の住まい",
-      "description": "ヒラ・クリフ・ドウェリングス国定記念物、ニューメキシコ州、アメリカ",
-      "credit": "© Chiara Salvadori/Getty Images",
-      "copyright": "ヒラ・クリフ・ドウェリングス国定記念物、ニューメキシコ州、アメリカ (© Chiara Salvadori/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E3%83%92%E3%83%A9%E3%83%BB%E3%82%AF%E3%83%AA%E3%83%95%E3%83%BB%E3%83%89%E3%82%A6%E3%82%A7%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%B9%E5%9B%BD%E5%AE%9A%E8%A8%98%E5%BF%B5%E7%89%A9&form=hpcapt&filters=HpDate%3a%2220261115_1500%22",
-      "originalDate": "20261115",
-      "fullStartDate": "202611151500",
       "wallpaper": true
     }
   ]

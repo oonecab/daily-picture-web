@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-11-30T02:43:09.803Z",
+  "fetchedAt": "2026-12-01T09:56:13.885Z",
   "images": [
+    {
+      "id": "OHR.EmperorAntarctica_DE-DE3841709810",
+      "market": "de-DE",
+      "date": "2026-12-01",
+      "title": "Kaiserliches Reich",
+      "description": "Kaiserpinguine, Königin-Maud-Land, Antarktis",
+      "credit": "© Stefan Christmann/Nature Picture Library",
+      "copyright": "Kaiserpinguine, Königin-Maud-Land, Antarktis (© Stefan Christmann/Nature Picture Library)",
+      "sourceUrl": "https://www.bing.com/search?q=Antarktis-Tag&form=hpcapt&filters=HpDate%3a%2220261130_2300%22",
+      "originalDate": "20261130",
+      "fullStartDate": "202611302300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.QuiraingSkye_DE-DE2362722760",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Glacier-Nationalpark%2c+Montana%2c+USA&form=hpcapt&filters=HpDate%3a%2220261116_2300%22",
       "originalDate": "20261116",
       "fullStartDate": "202611162300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.GilaCliff_DE-DE8866174254",
-      "market": "de-DE",
-      "date": "2026-11-16",
-      "title": "Für die Ewigkeit gebaut",
-      "description": "Gila Cliff Dwellings National Monument, New Mexico, USA",
-      "credit": "© Chiara Salvadori/Getty Images",
-      "copyright": "Gila Cliff Dwellings National Monument, New Mexico, USA (© Chiara Salvadori/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Gila+Cliff+Dwellings+National+Monument&form=hpcapt&filters=HpDate%3a%2220261115_2300%22",
-      "originalDate": "20261115",
-      "fullStartDate": "202611152300",
       "wallpaper": true
     }
   ]

@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-11-30T02:43:09.613Z",
+  "fetchedAt": "2026-12-01T09:56:13.593Z",
   "images": [
+    {
+      "id": "OHR.EmperorAntarctica_ZH-CN2597241765",
+      "market": "zh-CN",
+      "date": "2026-12-01",
+      "title": "帝企鹅的家园",
+      "description": "帝企鹅，毛德皇后地，南极洲",
+      "credit": "© Stefan Christmann/Nature Picture Library",
+      "copyright": "帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)",
+      "sourceUrl": "https://www.bing.com/search?q=%E5%8D%97%E6%9E%81%E6%B4%B2%E6%97%A5&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261130",
+      "fullStartDate": "202611301600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.QuiraingSkye_ZH-CN0793055710",
       "market": "zh-CN",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E5%86%B0%E5%B7%9D%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD%E7%9A%84%E9%9B%AA%E6%9D%BE%E6%9E%97%E6%AD%A5%E9%81%93&form=hpcapt&mkt=zh-cn",
       "originalDate": "20261116",
       "fullStartDate": "202611161600",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.GilaCliff_ZH-CN2393001519",
-      "market": "zh-CN",
-      "date": "2026-11-16",
-      "title": "历经岁月，屹立不倒",
-      "description": "美国新墨西哥州吉拉悬崖民居国家纪念地",
-      "credit": "© Chiara Salvadori/Getty Images",
-      "copyright": "美国新墨西哥州吉拉悬崖民居国家纪念地 (© Chiara Salvadori/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E5%90%89%E6%8B%89%E6%82%AC%E5%B4%96%E6%B0%91%E5%B1%85%E5%9B%BD%E5%AE%B6%E7%BA%AA%E5%BF%B5%E5%9C%B0&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261115",
-      "fullStartDate": "202611151600",
       "wallpaper": true
     }
   ]
