@@ -1,8 +1,34 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-12-01T09:56:13.593Z",
+  "fetchedAt": "2026-12-02T16:48:19.725Z",
   "images": [
+    {
+      "id": "OHR.FicasBenghalensis_ZH-CN3012138144",
+      "market": "zh-CN",
+      "date": "2026-12-03",
+      "title": "扎根历史",
+      "description": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度",
+      "credit": "© Vincent Grafhorst/Minden Pictures",
+      "copyright": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
+      "sourceUrl": "https://www.bing.com/search?q=%E4%BC%A6%E6%BB%95%E6%B3%A2%E5%B0%94%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261202",
+      "fullStartDate": "202612021600",
+      "wallpaper": true
+    },
+    {
+      "id": "OHR.ValettaSunrise_ZH-CN2806828520",
+      "market": "zh-CN",
+      "date": "2026-12-02",
+      "title": "瓦莱塔的黎明",
+      "description": "瓦莱塔历史名城，马耳他",
+      "credit": "© RudyBalasko/Getty Images",
+      "copyright": "瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E7%93%A6%E8%8E%B1%E5%A1%94+%E9%A9%AC%E8%80%B3%E4%BB%96&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261201",
+      "fullStartDate": "202612011600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.EmperorAntarctica_ZH-CN2597241765",
       "market": "zh-CN",
@@ -171,32 +197,6 @@
       "originalDate": "20261118",
       "fullStartDate": "202611181600",
       "wallpaper": false
-    },
-    {
-      "id": "OHR.BarnOwlsUnite_ZH-CN2930153291",
-      "market": "zh-CN",
-      "date": "2026-11-18",
-      "title": "从黄昏狩猎到黎明",
-      "description": "一对仓鸮",
-      "credit": "© Zahoor Salmi/Getty Images",
-      "copyright": "一对仓鸮 (© Zahoor Salmi/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E4%BB%93%E9%B8%AE&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261117",
-      "fullStartDate": "202611171600",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.TrailCedars_ZH-CN2670680285",
-      "market": "zh-CN",
-      "date": "2026-11-17",
-      "title": "走进广阔的大自然",
-      "description": "雪松林步道，冰川国家公园，蒙大拿州，美国",
-      "credit": "© DBushue Photography/Getty Images",
-      "copyright": "雪松林步道，冰川国家公园，蒙大拿州，美国 (© DBushue Photography/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E5%86%B0%E5%B7%9D%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD%E7%9A%84%E9%9B%AA%E6%9D%BE%E6%9E%97%E6%AD%A5%E9%81%93&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261116",
-      "fullStartDate": "202611161600",
-      "wallpaper": true
     }
   ]
 }

@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "fr-FR",
-  "fetchedAt": "2026-12-01T09:56:13.931Z",
+  "fetchedAt": "2026-12-02T16:48:20.096Z",
   "images": [
+    {
+      "id": "OHR.ValettaSunrise_FR-FR3681826465",
+      "market": "fr-FR",
+      "date": "2026-12-02",
+      "title": "L'aube sur La Valette",
+      "description": "Cité historique de la Valette, Malte",
+      "credit": "© RudyBalasko/Getty Images",
+      "copyright": "Cité historique de la Valette, Malte (© RudyBalasko/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=la+valette+malte&form=hpcapt&filters=HpDate%3a%2220261201_2300%22",
+      "originalDate": "20261201",
+      "fullStartDate": "202612012300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.EmperorAntarctica_FR-FR3759602204",
       "market": "fr-FR",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=chouette+effraie&form=hpcapt&filters=HpDate%3a%2220261117_2300%22",
       "originalDate": "20261117",
       "fullStartDate": "202611172300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.TrailCedars_FR-FR7583904016",
-      "market": "fr-FR",
-      "date": "2026-11-17",
-      "title": "À la découverte des grands espaces",
-      "description": "Sentier des cèdres, parc national de Glacier, Montana, États-Unis",
-      "credit": "© DBushue Photography/Getty Images",
-      "copyright": "Sentier des cèdres, parc national de Glacier, Montana, États-Unis (© DBushue Photography/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Parc+national+de+Glacier+Montana&form=hpcapt&filters=HpDate%3a%2220261116_2300%22",
-      "originalDate": "20261116",
-      "fullStartDate": "202611162300",
       "wallpaper": true
     }
   ]

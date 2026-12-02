@@ -1,8 +1,34 @@
 {
   "schemaVersion": 1,
   "market": "ja-JP",
-  "fetchedAt": "2026-12-01T09:56:13.794Z",
+  "fetchedAt": "2026-12-02T16:48:19.979Z",
   "images": [
+    {
+      "id": "OHR.FicasBenghalensis_JA-JP7585568374",
+      "market": "ja-JP",
+      "date": "2026-12-03",
+      "title": "歴史に根を張る木",
+      "description": "アーチ状の遺跡に根を張るベンガルボダイジュ、ランタンボール国立公園、インド",
+      "credit": "© Vincent Grafhorst/Minden Pictures",
+      "copyright": "アーチ状の遺跡に根を張るベンガルボダイジュ、ランタンボール国立公園、インド (© Vincent Grafhorst/Minden Pictures)",
+      "sourceUrl": "https://www.bing.com/search?q=%E3%83%A9%E3%83%B3%E3%82%BF%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92&form=hpcapt&filters=HpDate%3a%2220261202_1500%22",
+      "originalDate": "20261202",
+      "fullStartDate": "202612021500",
+      "wallpaper": true
+    },
+    {
+      "id": "OHR.ValettaSunrise_JA-JP6687467601",
+      "market": "ja-JP",
+      "date": "2026-12-02",
+      "title": "朝日に染まるバレッタ",
+      "description": "歴史ある街バレッタ、マルタ",
+      "credit": "© RudyBalasko/Getty Images",
+      "copyright": "歴史ある街バレッタ、マルタ (© RudyBalasko/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E3%83%90%E3%83%AC%E3%83%83%E3%82%BF+%E3%83%9E%E3%83%AB%E3%82%BF&form=hpcapt&filters=HpDate%3a%2220261201_1500%22",
+      "originalDate": "20261201",
+      "fullStartDate": "202612011500",
+      "wallpaper": true
+    },
     {
       "id": "OHR.EmperorAntarctica_JA-JP6380186191",
       "market": "ja-JP",
@@ -171,32 +197,6 @@
       "originalDate": "20261118",
       "fullStartDate": "202611181500",
       "wallpaper": false
-    },
-    {
-      "id": "OHR.BarnOwlsUnite_JA-JP5990292316",
-      "market": "ja-JP",
-      "date": "2026-11-18",
-      "title": "夕暮れから始まる狩り",
-      "description": "メンフクロウのつがい",
-      "credit": "© Zahoor Salmi/Getty Images",
-      "copyright": "メンフクロウのつがい (© Zahoor Salmi/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E3%83%A1%E3%83%B3%E3%83%95%E3%82%AF%E3%83%AD%E3%82%A6&form=hpcapt&filters=HpDate%3a%2220261117_1500%22",
-      "originalDate": "20261117",
-      "fullStartDate": "202611171500",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.TrailCedars_JA-JP3850490248",
-      "market": "ja-JP",
-      "date": "2026-11-17",
-      "title": "さあ、大自然の中へ",
-      "description": "トレイル・オブ・ザ・シーダーズ、グレイシャー国立公園、モンタナ州、アメリカ",
-      "credit": "© DBushue Photography/Getty Images",
-      "copyright": "トレイル・オブ・ザ・シーダーズ、グレイシャー国立公園、モンタナ州、アメリカ (© DBushue Photography/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E3%82%B0%E3%83%AC%E3%82%A4%E3%82%B7%E3%83%A3%E3%83%BC%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92&form=hpcapt&filters=HpDate%3a%2220261116_1500%22",
-      "originalDate": "20261116",
-      "fullStartDate": "202611161500",
-      "wallpaper": true
     }
   ]
 }

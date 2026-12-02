@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-01T09:56:13.885Z",
+  "fetchedAt": "2026-12-02T16:48:20.038Z",
   "images": [
+    {
+      "id": "OHR.ValettaSunrise_DE-DE8288666758",
+      "market": "de-DE",
+      "date": "2026-12-02",
+      "title": "Morgendämmerung über Valletta",
+      "description": "Die Altstadt von Valletta, Malta",
+      "credit": "© RudyBalasko/Getty Images",
+      "copyright": "Die Altstadt von Valletta, Malta (© RudyBalasko/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Valletta%2c+Malta&form=hpcapt&filters=HpDate%3a%2220261201_2300%22",
+      "originalDate": "20261201",
+      "fullStartDate": "202612012300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.EmperorAntarctica_DE-DE3841709810",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Schleiereule&form=hpcapt&filters=HpDate%3a%2220261117_2300%22",
       "originalDate": "20261117",
       "fullStartDate": "202611172300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.TrailCedars_DE-DE2756657002",
-      "market": "de-DE",
-      "date": "2026-11-17",
-      "title": "Raus in die Natur!",
-      "description": "Trail of the Cedars, Glacier-Nationalpark, Montana, USA",
-      "credit": "© DBushue Photography/Getty Images",
-      "copyright": "Trail of the Cedars, Glacier-Nationalpark, Montana, USA (© DBushue Photography/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Glacier-Nationalpark%2c+Montana%2c+USA&form=hpcapt&filters=HpDate%3a%2220261116_2300%22",
-      "originalDate": "20261116",
-      "fullStartDate": "202611162300",
       "wallpaper": true
     }
   ]
