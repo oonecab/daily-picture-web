@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-12-02T16:48:19.725Z",
+  "fetchedAt": "2026-12-03T21:00:00.095Z",
   "images": [
+    {
+      "id": "OHR.CheetahLove_ZH-CN3674247757",
+      "market": "zh-CN",
+      "date": "2026-12-04",
+      "title": "让野外的斑点身影长存",
+      "description": "雌猎豹与幼崽，桑布鲁地区，肯尼亚",
+      "credit": "© Andy Rouse/Nature Picture Library",
+      "copyright": "雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)",
+      "sourceUrl": "https://www.bing.com/search?q=%E5%9B%BD%E9%99%85%E7%8C%8E%E8%B1%B9%E6%97%A5&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261203",
+      "fullStartDate": "202612031600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.FicasBenghalensis_ZH-CN3012138144",
       "market": "zh-CN",
@@ -184,19 +197,6 @@
       "originalDate": "20261119",
       "fullStartDate": "202611191600",
       "wallpaper": true
-    },
-    {
-      "id": "OHR.KnowledgeSculpture_ZH-CN3168800853",
-      "market": "zh-CN",
-      "date": "2026-11-19",
-      "title": "思想在此成形",
-      "description": "雕塑《知识之躯》，由豪梅·普兰萨创作，位于德国法兰克福的法兰克福歌德大学",
-      "credit": "© Todamo/Shutterstock",
-      "copyright": "雕塑《知识之躯》，由豪梅·普兰萨创作，位于德国法兰克福的法兰克福歌德大学 (© Todamo/Shutterstock)",
-      "sourceUrl": "https://www.bing.com/search?q=%E4%B8%96%E7%95%8C%E5%93%B2%E5%AD%A6%E6%97%A5&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261118",
-      "fullStartDate": "202611181600",
-      "wallpaper": false
     }
   ]
 }

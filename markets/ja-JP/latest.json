@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "ja-JP",
-  "fetchedAt": "2026-12-02T16:48:19.979Z",
+  "fetchedAt": "2026-12-03T21:00:00.253Z",
   "images": [
+    {
+      "id": "OHR.CheetahLove_JA-JP7837288221",
+      "market": "ja-JP",
+      "date": "2026-12-04",
+      "title": "野生で生き続けるために",
+      "description": "チーターの母子、サンブル、ケニア",
+      "credit": "© Andy Rouse/Nature Picture Library",
+      "copyright": "チーターの母子、サンブル、ケニア (© Andy Rouse/Nature Picture Library)",
+      "sourceUrl": "https://www.bing.com/search?q=%E5%9B%BD%E9%9A%9B%E3%83%81%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%AE%E6%97%A5&form=hpcapt&filters=HpDate%3a%2220261203_1500%22",
+      "originalDate": "20261203",
+      "fullStartDate": "202612031500",
+      "wallpaper": true
+    },
     {
       "id": "OHR.FicasBenghalensis_JA-JP7585568374",
       "market": "ja-JP",
@@ -184,19 +197,6 @@
       "originalDate": "20261119",
       "fullStartDate": "202611191500",
       "wallpaper": true
-    },
-    {
-      "id": "OHR.KnowledgeSculpture_JA-JP6514822082",
-      "market": "ja-JP",
-      "date": "2026-11-19",
-      "title": "アイデアが形になる場所",
-      "description": "ジャウメ・プレンサの彫刻「ボディ・オブ・ノレッジ」、ゲーテ大学、フランクフルト、ドイツ",
-      "credit": "© Todamo/Shutterstock",
-      "copyright": "ジャウメ・プレンサの彫刻「ボディ・オブ・ノレッジ」、ゲーテ大学、フランクフルト、ドイツ (© Todamo/Shutterstock)",
-      "sourceUrl": "https://www.bing.com/search?q=%E4%B8%96%E7%95%8C%E5%93%B2%E5%AD%A6%E3%81%AE%E6%97%A5&form=hpcapt&filters=HpDate%3a%2220261118_1500%22",
-      "originalDate": "20261118",
-      "fullStartDate": "202611181500",
-      "wallpaper": false
     }
   ]
 }

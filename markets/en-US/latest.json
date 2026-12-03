@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-US",
-  "fetchedAt": "2026-12-02T16:48:19.857Z",
+  "fetchedAt": "2026-12-03T21:00:00.193Z",
   "images": [
+    {
+      "id": "OHR.FicasBenghalensis_EN-US7128870149",
+      "market": "en-US",
+      "date": "2026-12-03",
+      "title": "Rooted in history",
+      "description": "Indian banyan tree on arch ruin, Ranthambore National Park, India",
+      "credit": "© Vincent Grafhorst/Minden Pictures",
+      "copyright": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)",
+      "sourceUrl": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261203_0800%22",
+      "originalDate": "20261203",
+      "fullStartDate": "202612030800",
+      "wallpaper": true
+    },
     {
       "id": "OHR.ValettaSunrise_EN-US6993641480",
       "market": "en-US",
@@ -184,19 +197,6 @@
       "originalDate": "20261119",
       "fullStartDate": "202611190800",
       "wallpaper": false
-    },
-    {
-      "id": "OHR.BarnOwlsUnite_EN-US9661992435",
-      "market": "en-US",
-      "date": "2026-11-18",
-      "title": "Hunting from dusk till dawn",
-      "description": "Pair of barn owls",
-      "credit": "© Zahoor Salmi/Getty Images",
-      "copyright": "Pair of barn owls (© Zahoor Salmi/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Barn+owl&form=hpcapt&filters=HpDate%3a%2220261118_0800%22",
-      "originalDate": "20261118",
-      "fullStartDate": "202611180800",
-      "wallpaper": true
     }
   ]
 }

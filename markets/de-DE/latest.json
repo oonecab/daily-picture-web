@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-02T16:48:20.038Z",
+  "fetchedAt": "2026-12-03T21:00:00.280Z",
   "images": [
+    {
+      "id": "OHR.FicasBenghalensis_DE-DE0055546952",
+      "market": "de-DE",
+      "date": "2026-12-03",
+      "title": "In der Geschichte verwurzelt",
+      "description": "Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien",
+      "credit": "© Vincent Grafhorst/Minden Pictures",
+      "copyright": "Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien (© Vincent Grafhorst/Minden Pictures)",
+      "sourceUrl": "https://www.bing.com/search?q=Ranthambore-Nationalpark&form=hpcapt&filters=HpDate%3a%2220261202_2300%22",
+      "originalDate": "20261202",
+      "fullStartDate": "202612022300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.ValettaSunrise_DE-DE8288666758",
       "market": "de-DE",
@@ -184,19 +197,6 @@
       "originalDate": "20261118",
       "fullStartDate": "202611182300",
       "wallpaper": false
-    },
-    {
-      "id": "OHR.BarnOwlsUnite_DE-DE3292837255",
-      "market": "de-DE",
-      "date": "2026-11-18",
-      "title": "Jäger der Nacht",
-      "description": "Ein Schleiereulenpaar",
-      "credit": "© Zahoor Salmi/Getty Images",
-      "copyright": "Ein Schleiereulenpaar (© Zahoor Salmi/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Schleiereule&form=hpcapt&filters=HpDate%3a%2220261117_2300%22",
-      "originalDate": "20261117",
-      "fullStartDate": "202611172300",
-      "wallpaper": true
     }
   ]
 }
