@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "fr-FR",
-  "fetchedAt": "2026-12-03T21:00:00.304Z",
+  "fetchedAt": "2026-12-04T10:39:30.087Z",
   "images": [
+    {
+      "id": "OHR.CheetahLove_FR-FR2952592865",
+      "market": "fr-FR",
+      "date": "2026-12-04",
+      "title": "Un sprinter naturel",
+      "description": "Guéparde et son petit, Samburu, Kenya",
+      "credit": "© Andy Rouse/Nature Picture Library",
+      "copyright": "Guéparde et son petit, Samburu, Kenya (© Andy Rouse/Nature Picture Library)",
+      "sourceUrl": "https://www.bing.com/search?q=Journ%C3%A9e+internationale+du+gu%C3%A9pard&form=hpcapt&filters=HpDate%3a%2220261203_2300%22",
+      "originalDate": "20261203",
+      "fullStartDate": "202612032300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.FicasBenghalensis_FR-FR8483922744",
       "market": "fr-FR",
@@ -184,19 +197,6 @@
       "originalDate": "20261119",
       "fullStartDate": "202611192300",
       "wallpaper": true
-    },
-    {
-      "id": "OHR.KnowledgeSculpture_FR-FR2837374405",
-      "market": "fr-FR",
-      "date": "2026-11-19",
-      "title": "Quand les idées prennent forme",
-      "description": "\"Body of Knowledge\" sculpture de Jaume Plensa, Université Goethe de Francfort, Allemagne",
-      "credit": "© Todamo/Shutterstock",
-      "copyright": "\"Body of Knowledge\" sculpture de Jaume Plensa, Université Goethe de Francfort, Allemagne (© Todamo/Shutterstock)",
-      "sourceUrl": "https://www.bing.com/search?q=Journ%C3%A9e+mondiale+de+la+philosophie&form=hpcapt&filters=HpDate%3a%2220261118_2300%22",
-      "originalDate": "20261118",
-      "fullStartDate": "202611182300",
-      "wallpaper": false
     }
   ]
 }
