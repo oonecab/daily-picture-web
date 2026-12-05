@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-GB",
-  "fetchedAt": "2026-12-04T10:39:29.999Z",
+  "fetchedAt": "2026-12-05T02:54:23.469Z",
   "images": [
+    {
+      "id": "OHR.SanibelMangroves_EN-GB6051247615",
+      "market": "en-GB",
+      "date": "2026-12-05",
+      "title": "Life along the water's edge",
+      "description": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida, USA",
+      "credit": "© Diana Robinson Photography/Getty Images",
+      "copyright": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Bowmans+Beach+Mangrove+Canal+Sanibel+Island+Florida&form=hpcapt&filters=HpDate%3a%2220261205_0000%22",
+      "originalDate": "20261205",
+      "fullStartDate": "202612050000",
+      "wallpaper": true
+    },
     {
       "id": "OHR.CheetahLove_EN-GB3627847747",
       "market": "en-GB",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Nice+France&form=hpcapt&filters=HpDate%3a%2220261121_0000%22",
       "originalDate": "20261121",
       "fullStartDate": "202611210000",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.Megaptera_EN-GB2786065203",
-      "market": "en-GB",
-      "date": "2026-11-20",
-      "title": "Feasting in the fjords",
-      "description": "Diving humpback whale, Kvaloya, Troms, Northern Norway",
-      "credit": "© Espen Bergersen/Minden Pictures",
-      "copyright": "Diving humpback whale, Kvaloya, Troms, Northern Norway (© Espen Bergersen/Minden Pictures)",
-      "sourceUrl": "https://www.bing.com/search?q=humpback+whales&form=hpcapt&filters=HpDate%3a%2220261120_0000%22",
-      "originalDate": "20261120",
-      "fullStartDate": "202611200000",
       "wallpaper": true
     }
   ]

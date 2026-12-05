@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "fr-FR",
-  "fetchedAt": "2026-12-04T10:39:30.087Z",
+  "fetchedAt": "2026-12-05T02:54:23.528Z",
   "images": [
+    {
+      "id": "OHR.SanibelMangroves_FR-FR5951256915",
+      "market": "fr-FR",
+      "date": "2026-12-05",
+      "title": "Entre plage et mangrove",
+      "description": "Mangroves sur l’île de Sanibel, Floride, États-Unis",
+      "credit": "© Diana Robinson Photography/Getty Images",
+      "copyright": "Mangroves sur l’île de Sanibel, Floride, États-Unis (© Diana Robinson Photography/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=canal+dans+mangrove+bowman%27s+beach+sanibel&form=hpcapt&filters=HpDate%3a%2220261204_2300%22",
+      "originalDate": "20261204",
+      "fullStartDate": "202612042300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.CheetahLove_FR-FR2952592865",
       "market": "fr-FR",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Nice+France&form=hpcapt&filters=HpDate%3a%2220261120_2300%22",
       "originalDate": "20261120",
       "fullStartDate": "202611202300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.Megaptera_FR-FR4844041131",
-      "market": "fr-FR",
-      "date": "2026-11-20",
-      "title": "Festin dans les fjords",
-      "description": "Baleine à bosse plongeant, Kvaløya, Troms, Norvège",
-      "credit": "© Espen Bergersen/Minden Pictures",
-      "copyright": "Baleine à bosse plongeant, Kvaløya, Troms, Norvège (© Espen Bergersen/Minden Pictures)",
-      "sourceUrl": "https://www.bing.com/search?q=baleine+%C3%A0+bosse&form=hpcapt&filters=HpDate%3a%2220261119_2300%22",
-      "originalDate": "20261119",
-      "fullStartDate": "202611192300",
       "wallpaper": true
     }
   ]

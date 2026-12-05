@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-04T10:39:30.060Z",
+  "fetchedAt": "2026-12-05T02:54:23.509Z",
   "images": [
+    {
+      "id": "OHR.SanibelMangroves_DE-DE2071542938",
+      "market": "de-DE",
+      "date": "2026-12-05",
+      "title": "Leben am Wasser",
+      "description": "Bowman’s Beach Mangrovenkanal, Sanibel Island, Florida, USA",
+      "credit": "© Diana Robinson Photography/Getty Images",
+      "copyright": "Bowman’s Beach Mangrovenkanal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Bowmans+Beach+Mangrovenkanal%2c+Sanibel+Island%2c+Florida&form=hpcapt&filters=HpDate%3a%2220261204_2300%22",
+      "originalDate": "20261204",
+      "fullStartDate": "202612042300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.CheetahLove_DE-DE0745931439",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Nizza+Frankreich&form=hpcapt&filters=HpDate%3a%2220261120_2300%22",
       "originalDate": "20261120",
       "fullStartDate": "202611202300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.Megaptera_DE-DE6966438629",
-      "market": "de-DE",
-      "date": "2026-11-20",
-      "title": "Festmahl in den Fjorden",
-      "description": "Tauchender Buckelwal (Megaptera novaeangliae) Kvaloya, Troms, Norwegen",
-      "credit": "© Espen Bergersen/Minden Pictures",
-      "copyright": "Tauchender Buckelwal (Megaptera novaeangliae) Kvaloya, Troms, Norwegen (© Espen Bergersen/Minden Pictures)",
-      "sourceUrl": "https://www.bing.com/search?q=Buckelwal&form=hpcapt&filters=HpDate%3a%2220261119_2300%22",
-      "originalDate": "20261119",
-      "fullStartDate": "202611192300",
       "wallpaper": true
     }
   ]
