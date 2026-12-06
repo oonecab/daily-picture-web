@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "ja-JP",
-  "fetchedAt": "2026-12-05T02:54:23.489Z",
+  "fetchedAt": "2026-12-06T02:20:43.318Z",
   "images": [
+    {
+      "id": "OHR.BlueDanube_JA-JP8580928336",
+      "market": "ja-JP",
+      "date": "2026-12-06",
+      "title": "おとぎ話のような絶景",
+      "description": "ドナウ川を見下ろす漁夫の砦、ブダペスト、ハンガリー",
+      "credit": "© ZoltanGabor/Getty Images",
+      "copyright": "ドナウ川を見下ろす漁夫の砦、ブダペスト、ハンガリー (© ZoltanGabor/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E6%BC%81%E5%A4%AB%E3%81%AE%E7%A0%A6&form=hpcapt&filters=HpDate%3a%2220261205_1500%22",
+      "originalDate": "20261205",
+      "fullStartDate": "202612051500",
+      "wallpaper": true
+    },
     {
       "id": "OHR.SanibelMangroves_JA-JP9170961291",
       "market": "ja-JP",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E3%82%B5%E3%83%B3%E3%82%BF%E3%83%BB%E3%83%95%E3%82%B9%E3%82%BF%E7%A4%BC%E6%8B%9D%E5%A0%82&form=hpcapt&filters=HpDate%3a%2220261121_1500%22",
       "originalDate": "20261121",
       "fullStartDate": "202611211500",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.RedNice_JA-JP4725682184",
-      "market": "ja-JP",
-      "date": "2026-11-21",
-      "title": "テラコッタ色に染まる街",
-      "description": "ニース、プロヴァンス＝アルプ＝コート・ダジュール地域圏、フランス",
-      "credit": "© Siripong Kaewla-iad/Getty Images",
-      "copyright": "ニース、プロヴァンス＝アルプ＝コート・ダジュール地域圏、フランス (© Siripong Kaewla-iad/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E3%83%8B%E3%83%BC%E3%82%B9+%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9&form=hpcapt&filters=HpDate%3a%2220261120_1500%22",
-      "originalDate": "20261120",
-      "fullStartDate": "202611201500",
       "wallpaper": true
     }
   ]

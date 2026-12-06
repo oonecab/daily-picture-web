@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "fr-FR",
-  "fetchedAt": "2026-12-05T02:54:23.528Z",
+  "fetchedAt": "2026-12-06T02:20:43.386Z",
   "images": [
+    {
+      "id": "OHR.BlueDanube_FR-FR6093280311",
+      "market": "fr-FR",
+      "date": "2026-12-06",
+      "title": "Millénaire d’une nation",
+      "description": "Le Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie",
+      "credit": "© ZoltanGabor/Getty Images",
+      "copyright": "Le Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie (© ZoltanGabor/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=bastion+des+p%C3%AAcheurs&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
+      "originalDate": "20261205",
+      "fullStartDate": "202612052300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.SanibelMangroves_FR-FR5951256915",
       "market": "fr-FR",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Ermitage+de+Santa+Justa&form=hpcapt&filters=HpDate%3a%2220261121_2300%22",
       "originalDate": "20261121",
       "fullStartDate": "202611212300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.RedNice_FR-FR1499556885",
-      "market": "fr-FR",
-      "date": "2026-11-21",
-      "title": "Mosaïque de terre cuite",
-      "description": "Nice, Provence-Alpes-Côte d'Azur",
-      "credit": "© Siripong Kaewla-iad/Getty Images",
-      "copyright": "Nice, Provence-Alpes-Côte d'Azur (© Siripong Kaewla-iad/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Nice+France&form=hpcapt&filters=HpDate%3a%2220261120_2300%22",
-      "originalDate": "20261120",
-      "fullStartDate": "202611202300",
       "wallpaper": true
     }
   ]

@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-05T02:54:23.509Z",
+  "fetchedAt": "2026-12-06T02:20:43.352Z",
   "images": [
+    {
+      "id": "OHR.BlueDanube_DE-DE4416388051",
+      "market": "de-DE",
+      "date": "2026-12-06",
+      "title": "Ein Panorama wie aus dem Bilderbuch",
+      "description": "Die Fischerbastei mit Blick auf die Donau, Budapest, Ungarn",
+      "credit": "© ZoltanGabor/Getty Images",
+      "copyright": "Die Fischerbastei mit Blick auf die Donau, Budapest, Ungarn (© ZoltanGabor/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Fischerbastei&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
+      "originalDate": "20261205",
+      "fullStartDate": "202612052300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.SanibelMangroves_DE-DE2071542938",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Einsiedelei+Santa+Justa+Spanien&form=hpcapt&filters=HpDate%3a%2220261121_2300%22",
       "originalDate": "20261121",
       "fullStartDate": "202611212300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.RedNice_DE-DE7638538750",
-      "market": "de-DE",
-      "date": "2026-11-21",
-      "title": "Ein Traum aus Terrakotta",
-      "description": "Nizza, Provence-Alpes-Côte d'Azur, Frankreich",
-      "credit": "© Siripong Kaewla-iad/Getty Images",
-      "copyright": "Nizza, Provence-Alpes-Côte d'Azur, Frankreich (© Siripong Kaewla-iad/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Nizza+Frankreich&form=hpcapt&filters=HpDate%3a%2220261120_2300%22",
-      "originalDate": "20261120",
-      "fullStartDate": "202611202300",
       "wallpaper": true
     }
   ]

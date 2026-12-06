@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-12-05T02:54:23.364Z",
+  "fetchedAt": "2026-12-06T02:20:43.128Z",
   "images": [
+    {
+      "id": "OHR.BlueDanube_ZH-CN4053999132",
+      "market": "zh-CN",
+      "date": "2026-12-06",
+      "title": "童话般的全景",
+      "description": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利",
+      "credit": "© ZoltanGabor/Getty Images",
+      "copyright": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E6%B8%94%E4%BA%BA%E5%A0%A1&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261205",
+      "fullStartDate": "202612051600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.SanibelMangroves_ZH-CN3894715519",
       "market": "zh-CN",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E5%9C%A3%E8%83%A1%E6%96%AF%E5%A1%94%E5%B0%8F%E6%95%99%E5%A0%82&form=hpcapt&mkt=zh-cn",
       "originalDate": "20261121",
       "fullStartDate": "202611211600",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.RedNice_ZH-CN3518429866",
-      "market": "zh-CN",
-      "date": "2026-11-21",
-      "title": "陶瓦屋顶下的梦",
-      "description": "法国普罗旺斯-阿尔卑斯-蔚蓝海岸大区尼斯",
-      "credit": "© Siripong Kaewla-iad/Getty Images",
-      "copyright": "法国普罗旺斯-阿尔卑斯-蔚蓝海岸大区尼斯 (© Siripong Kaewla-iad/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E6%B3%95%E5%9B%BD%E5%B0%BC%E6%96%AF&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261120",
-      "fullStartDate": "202611201600",
       "wallpaper": true
     }
   ]
