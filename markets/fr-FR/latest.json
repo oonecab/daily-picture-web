@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "fr-FR",
-  "fetchedAt": "2026-12-06T02:20:43.386Z",
+  "fetchedAt": "2026-12-07T02:32:41.574Z",
   "images": [
+    {
+      "id": "OHR.BNPsunrise_FR-FR6648118172",
+      "market": "fr-FR",
+      "date": "2026-12-07",
+      "title": "Reflet de la beauté",
+      "description": "Lac Moraine, Parc national de Banff, Canada",
+      "credit": "© sara_winter/Getty Images",
+      "copyright": "Lac Moraine, Parc national de Banff, Canada (© sara_winter/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Lac+Moraine+Parc+national+de+Banff&form=hpcapt&filters=HpDate%3a%2220261206_2300%22",
+      "originalDate": "20261206",
+      "fullStartDate": "202612062300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.BlueDanube_FR-FR6093280311",
       "market": "fr-FR",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Journ%C3%A9e+de+Fibonacci&form=hpcapt&filters=HpDate%3a%2220261122_2300%22",
       "originalDate": "20261122",
       "fullStartDate": "202611222300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.JustaHermitage_FR-FR2303317894",
-      "market": "fr-FR",
-      "date": "2026-11-22",
-      "title": "Refuge au milieu des vagues",
-      "description": "Ermitage de Santa Justa, Cantabrie, Espagne",
-      "credit": "© Tramont_ana/Getty Images",
-      "copyright": "Ermitage de Santa Justa, Cantabrie, Espagne (© Tramont_ana/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Ermitage+de+Santa+Justa&form=hpcapt&filters=HpDate%3a%2220261121_2300%22",
-      "originalDate": "20261121",
-      "fullStartDate": "202611212300",
       "wallpaper": true
     }
   ]

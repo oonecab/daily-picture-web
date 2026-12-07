@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-06T02:20:43.352Z",
+  "fetchedAt": "2026-12-07T02:32:41.548Z",
   "images": [
+    {
+      "id": "OHR.BNPsunrise_DE-DE5003533892",
+      "market": "de-DE",
+      "date": "2026-12-07",
+      "title": "Strahlende Schönheit",
+      "description": "Moraine Lake, Banff-Nationalpark, Kanada",
+      "credit": "© sara_winter/Getty Images",
+      "copyright": "Moraine Lake, Banff-Nationalpark, Kanada (© sara_winter/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Moraine+Lake+im+Banff-Nationalpark&form=hpcapt&filters=HpDate%3a%2220261206_2300%22",
+      "originalDate": "20261206",
+      "fullStartDate": "202612062300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.BlueDanube_DE-DE4416388051",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Fibonacci-Tag&form=hpcapt&filters=HpDate%3a%2220261122_2300%22",
       "originalDate": "20261122",
       "fullStartDate": "202611222300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.JustaHermitage_DE-DE4182731523",
-      "market": "de-DE",
-      "date": "2026-11-22",
-      "title": "Kapelle im Fels",
-      "description": "Die Kapelle und Einsiedelei von Santa Justa in Kantabrien, Spanien",
-      "credit": "© Tramont_ana/Getty Images",
-      "copyright": "Die Kapelle und Einsiedelei von Santa Justa in Kantabrien, Spanien (© Tramont_ana/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Einsiedelei+Santa+Justa+Spanien&form=hpcapt&filters=HpDate%3a%2220261121_2300%22",
-      "originalDate": "20261121",
-      "fullStartDate": "202611212300",
       "wallpaper": true
     }
   ]

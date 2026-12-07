@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-US",
-  "fetchedAt": "2026-12-06T02:20:43.247Z",
+  "fetchedAt": "2026-12-07T02:32:41.448Z",
   "images": [
+    {
+      "id": "OHR.BlueDanube_EN-US7561156212",
+      "market": "en-US",
+      "date": "2026-12-06",
+      "title": "Storybook panorama",
+      "description": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary",
+      "credit": "© ZoltanGabor/Getty Images",
+      "copyright": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261206_0800%22",
+      "originalDate": "20261206",
+      "fullStartDate": "202612060800",
+      "wallpaper": true
+    },
     {
       "id": "OHR.SanibelMangroves_EN-US7417090778",
       "market": "en-US",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Ermita+Santa+Justa+chapel&form=hpcapt&filters=HpDate%3a%2220261122_0800%22",
       "originalDate": "20261122",
       "fullStartDate": "202611220800",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.RedNice_EN-US9978351403",
-      "market": "en-US",
-      "date": "2026-11-21",
-      "title": "Terracotta dreams",
-      "description": "Nice, Provence-Alpes-Côte d'Azur, France",
-      "credit": "© Siripong Kaewla-iad/Getty Images",
-      "copyright": "Nice, Provence-Alpes-Côte d'Azur, France (© Siripong Kaewla-iad/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Nice+France&form=hpcapt&filters=HpDate%3a%2220261121_0800%22",
-      "originalDate": "20261121",
-      "fullStartDate": "202611210800",
       "wallpaper": true
     }
   ]
