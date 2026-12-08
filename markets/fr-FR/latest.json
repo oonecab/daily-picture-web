@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "fr-FR",
-  "fetchedAt": "2026-12-07T02:32:41.574Z",
+  "fetchedAt": "2026-12-08T07:07:08.890Z",
   "images": [
+    {
+      "id": "OHR.LaplandTree_FR-FR7446657806",
+      "market": "fr-FR",
+      "date": "2026-12-08",
+      "title": "Danse des aurores boréales",
+      "description": "Forêt sous les aurores boréales, Levi, Laponie, Finlande",
+      "credit": "© Roberto Moiola/Getty Images",
+      "copyright": "Forêt sous les aurores boréales, Levi, Laponie, Finlande  (© Roberto Moiola/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=aurore+polaire&form=hpcapt&filters=HpDate%3a%2220261207_2300%22",
+      "originalDate": "20261207",
+      "fullStartDate": "202612072300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.BNPsunrise_FR-FR6648118172",
       "market": "fr-FR",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%C3%A9cureuil+roux&form=hpcapt&filters=HpDate%3a%2220261123_2300%22",
       "originalDate": "20261123",
       "fullStartDate": "202611232300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.FibonacciFern_FR-FR6204076819",
-      "market": "fr-FR",
-      "date": "2026-11-23",
-      "title": "Géométrie au naturel",
-      "description": "Pousse de fougère",
-      "credit": "© Reza Saputra/Getty Images",
-      "copyright": "Pousse de fougère (© Reza Saputra/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Journ%C3%A9e+de+Fibonacci&form=hpcapt&filters=HpDate%3a%2220261122_2300%22",
-      "originalDate": "20261122",
-      "fullStartDate": "202611222300",
       "wallpaper": true
     }
   ]

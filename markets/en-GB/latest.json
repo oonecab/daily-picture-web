@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-GB",
-  "fetchedAt": "2026-12-07T02:32:41.483Z",
+  "fetchedAt": "2026-12-08T07:07:08.801Z",
   "images": [
+    {
+      "id": "OHR.LaplandTree_EN-GB5104604888",
+      "market": "en-GB",
+      "date": "2026-12-08",
+      "title": "Dance of the Northern Lights",
+      "description": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland",
+      "credit": "© Roberto Moiola/Getty Images",
+      "copyright": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Finnish+Lapland&form=hpcapt&filters=HpDate%3a%2220261208_0000%22",
+      "originalDate": "20261208",
+      "fullStartDate": "202612080000",
+      "wallpaper": true
+    },
     {
       "id": "OHR.BNPsunrise_EN-GB4709270627",
       "market": "en-GB",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Eurasian+red+squirrel&form=hpcapt&filters=HpDate%3a%2220261124_0000%22",
       "originalDate": "20261124",
       "fullStartDate": "202611240000",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.FibonacciFern_EN-GB6785963710",
-      "market": "en-GB",
-      "date": "2026-11-23",
-      "title": "Geometry in nature",
-      "description": "Fiddlehead fern",
-      "credit": "© Reza Saputra/Getty Images",
-      "copyright": "Fiddlehead fern (© Reza Saputra/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=fibonacci+day&form=hpcapt&filters=HpDate%3a%2220261123_0000%22",
-      "originalDate": "20261123",
-      "fullStartDate": "202611230000",
       "wallpaper": true
     }
   ]

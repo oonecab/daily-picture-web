@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-12-07T02:32:41.336Z",
+  "fetchedAt": "2026-12-08T07:07:08.678Z",
   "images": [
+    {
+      "id": "OHR.LaplandTree_ZH-CN4766952241",
+      "market": "zh-CN",
+      "date": "2026-12-08",
+      "title": "北极光之舞",
+      "description": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰",
+      "credit": "© Roberto Moiola/Getty Images",
+      "copyright": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E6%A0%91&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261207",
+      "fullStartDate": "202612071600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.DaxueY26_ZH-CN4028726564",
       "market": "zh-CN",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E6%AC%A7%E4%BA%9A%E7%BA%A2%E6%9D%BE%E9%BC%A0&form=hpcapt&mkt=zh-cn",
       "originalDate": "20261123",
       "fullStartDate": "202611231600",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.FibonacciFern_ZH-CN3882237848",
-      "market": "zh-CN",
-      "date": "2026-11-23",
-      "title": "自然中的几何之美",
-      "description": "蕨类植物的卷曲嫩叶",
-      "credit": "© Reza Saputra/Getty Images",
-      "copyright": "蕨类植物的卷曲嫩叶 (© Reza Saputra/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E6%96%90%E6%B3%A2%E9%82%A3%E5%A5%91%E6%97%A5&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261122",
-      "fullStartDate": "202611221600",
       "wallpaper": true
     }
   ]

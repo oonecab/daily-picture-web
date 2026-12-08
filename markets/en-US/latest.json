@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-US",
-  "fetchedAt": "2026-12-07T02:32:41.448Z",
+  "fetchedAt": "2026-12-08T07:07:08.772Z",
   "images": [
+    {
+      "id": "OHR.PearlHarborFlag_EN-US7679981157",
+      "market": "en-US",
+      "date": "2026-12-07",
+      "title": "A day of infamy",
+      "description": "American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii",
+      "credit": "© Michael Warwick/Shutterstock",
+      "copyright": "American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)",
+      "sourceUrl": "https://www.bing.com/search?q=Pearl+Harbor+Day&form=hpcapt&filters=HpDate%3a%2220261207_0800%22",
+      "originalDate": "20261207",
+      "fullStartDate": "202612070800",
+      "wallpaper": true
+    },
     {
       "id": "OHR.BlueDanube_EN-US7561156212",
       "market": "en-US",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=fibonacci+day&form=hpcapt&filters=HpDate%3a%2220261123_0800%22",
       "originalDate": "20261123",
       "fullStartDate": "202611230800",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.JustaHermitage_EN-US0130271816",
-      "market": "en-US",
-      "date": "2026-11-22",
-      "title": "Shelter among the waves",
-      "description": "The chapel and hermitage of Santa Justa in Cantabria, Spain",
-      "credit": "© Tramont_ana/Getty Images",
-      "copyright": "The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Ermita+Santa+Justa+chapel&form=hpcapt&filters=HpDate%3a%2220261122_0800%22",
-      "originalDate": "20261122",
-      "fullStartDate": "202611220800",
       "wallpaper": true
     }
   ]
