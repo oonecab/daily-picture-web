@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-08T07:07:08.860Z",
+  "fetchedAt": "2026-12-09T05:44:09.572Z",
   "images": [
+    {
+      "id": "OHR.TempleApollo_DE-DE5931597426",
+      "market": "de-DE",
+      "date": "2026-12-09",
+      "title": "Im Glanz der Geschichte",
+      "description": "Apollon-Tempel in Side, Antalya, Türkei",
+      "credit": "© ozgurdonmaz/Getty Images",
+      "copyright": "Apollon-Tempel in Side, Antalya, Türkei (© ozgurdonmaz/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Apollon-Tempel+Antalya&form=hpcapt&filters=HpDate%3a%2220261208_2300%22",
+      "originalDate": "20261208",
+      "fullStartDate": "202612082300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.LaplandTree_DE-DE5492760380",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Bryce-Canyon-Nationalpark&form=hpcapt&filters=HpDate%3a%2220261124_2300%22",
       "originalDate": "20261124",
       "fullStartDate": "202611242300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.CairngormsSquirrel_DE-DE7485834001",
-      "market": "de-DE",
-      "date": "2026-11-24",
-      "title": "Herbstliche Tarnung",
-      "description": "Eichhörnchen (Sciurus vulgaris) im Cairngorms-Nationalpark, Highlands, Schottland",
-      "credit": "© Scotland: The Big Picture/Minden Pictures",
-      "copyright": "Eichhörnchen (Sciurus vulgaris) im Cairngorms-Nationalpark, Highlands, Schottland (© Scotland: The Big Picture/Minden Pictures)",
-      "sourceUrl": "https://www.bing.com/search?q=Eurasisches+Eichh%C3%B6rnchen&form=hpcapt&filters=HpDate%3a%2220261123_2300%22",
-      "originalDate": "20261123",
-      "fullStartDate": "202611232300",
       "wallpaper": true
     }
   ]

@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "ja-JP",
-  "fetchedAt": "2026-12-08T07:07:08.833Z",
+  "fetchedAt": "2026-12-09T05:44:09.541Z",
   "images": [
+    {
+      "id": "OHR.TempleApollo_JA-JP1825412571",
+      "market": "ja-JP",
+      "date": "2026-12-09",
+      "title": "黄金色に輝く古代遺跡",
+      "description": "アポロン神殿、シデ、アンタルヤ、トルコ",
+      "credit": "© ozgurdonmaz/Getty Images",
+      "copyright": "アポロン神殿、シデ、アンタルヤ、トルコ (© ozgurdonmaz/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E3%82%B7%E3%83%87+%E3%82%A2%E3%83%9D%E3%83%AD%E3%83%B3%E7%A5%9E%E6%AE%BF&form=hpcapt&filters=HpDate%3a%2220261208_1500%22",
+      "originalDate": "20261208",
+      "fullStartDate": "202612081500",
+      "wallpaper": true
+    },
     {
       "id": "OHR.LaplandTree_JA-JP1536765917",
       "market": "ja-JP",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E3%83%96%E3%83%A9%E3%82%A4%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%8B%E3%82%AA%E3%83%B3%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92&form=hpcapt&filters=HpDate%3a%2220261124_1500%22",
       "originalDate": "20261124",
       "fullStartDate": "202611241500",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.CairngormsSquirrel_JA-JP8531667327",
-      "market": "ja-JP",
-      "date": "2026-11-24",
-      "title": "紅葉にまぎれて",
-      "description": "キタリス、ケアンゴームズ国立公園、ハイランド地方、スコットランド",
-      "credit": "© Scotland: The Big Picture/Minden Pictures",
-      "copyright": "キタリス、ケアンゴームズ国立公園、ハイランド地方、スコットランド (© Scotland: The Big Picture/Minden Pictures)",
-      "sourceUrl": "https://www.bing.com/search?q=%E3%82%AD%E3%82%BF%E3%83%AA%E3%82%B9&form=hpcapt&filters=HpDate%3a%2220261123_1500%22",
-      "originalDate": "20261123",
-      "fullStartDate": "202611231500",
       "wallpaper": true
     }
   ]
