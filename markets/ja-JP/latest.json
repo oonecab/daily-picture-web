@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "ja-JP",
-  "fetchedAt": "2026-12-10T09:35:54.270Z",
+  "fetchedAt": "2026-12-11T10:54:29.389Z",
   "images": [
+    {
+      "id": "OHR.ChoptaTrek_JA-JP4158556928",
+      "market": "ja-JP",
+      "date": "2026-12-11",
+      "title": "大自然の巨人たち",
+      "description": "チョプタから望むヒマラヤの峰々のパノラマ、ウッタラーカンド州、インド",
+      "credit": "© anand purohit/Getty Images",
+      "copyright": "チョプタから望むヒマラヤの峰々のパノラマ、ウッタラーカンド州、インド (© anand purohit/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E5%9B%BD%E9%9A%9B%E5%B1%B1%E5%B2%B3%E3%83%87%E3%83%BC&form=hpcapt&filters=HpDate%3a%2220261210_1500%22",
+      "originalDate": "20261210",
+      "fullStartDate": "202612101500",
+      "wallpaper": true
+    },
     {
       "id": "OHR.CheshireDeer_JA-JP8082534450",
       "market": "ja-JP",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E3%83%91%E3%82%A6%E3%82%A8%E3%83%AB%E6%B9%96&form=hpcapt&filters=HpDate%3a%2220261126_1500%22",
       "originalDate": "20261126",
       "fullStartDate": "202611261500",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.RFHilo_JA-JP7653681991",
-      "market": "ja-JP",
-      "date": "2026-11-26",
-      "title": "虹が舞い降りる滝",
-      "description": "ワイルク川のレインボー・フォールズ、ヒロ、ハワイ州、アメリカ",
-      "credit": "© Peter Unger/Getty Images",
-      "copyright": "ワイルク川のレインボー・フォールズ、ヒロ、ハワイ州、アメリカ (© Peter Unger/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E3%83%AC%E3%82%A4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%BB%E3%83%95%E3%82%A9%E3%83%BC%E3%83%AB%E3%82%BA+%E3%83%AF%E3%82%A4%E3%83%AB%E3%82%AF%E5%B7%9D+%E3%83%8F%E3%83%AF%E3%82%A4&form=hpcapt&filters=HpDate%3a%2220261125_1500%22",
-      "originalDate": "20261125",
-      "fullStartDate": "202611251500",
       "wallpaper": true
     }
   ]

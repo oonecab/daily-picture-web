@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-12-10T09:35:54.036Z",
+  "fetchedAt": "2026-12-11T10:54:29.179Z",
   "images": [
+    {
+      "id": "OHR.ChoptaTrek_ZH-CN8677683769",
+      "market": "zh-CN",
+      "date": "2026-12-11",
+      "title": "礼赞大自然的巨人",
+      "description": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度",
+      "credit": "© anand purohit/Getty Images",
+      "copyright": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E5%9B%BD%E9%99%85%E5%B1%B1%E5%B2%B3%E6%97%A5&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261210",
+      "fullStartDate": "202612101600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.CheshireDeer_ZH-CN4262413621",
       "market": "zh-CN",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E9%B2%8D%E5%A8%81%E5%B0%94%E6%B9%96&form=hpcapt&mkt=zh-cn",
       "originalDate": "20261126",
       "fullStartDate": "202611261600",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.RFHilo_ZH-CN5962114314",
-      "market": "zh-CN",
-      "date": "2026-11-26",
-      "title": "彩虹落下的地方",
-      "description": "怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国",
-      "credit": "© Peter Unger/Getty Images",
-      "copyright": "怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国 (© Peter Unger/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E5%A4%8F%E5%A8%81%E5%A4%B7%E5%B7%9E%E6%80%80%E5%8D%A2%E5%BA%93%E6%B2%B3%E7%9A%84%E5%BD%A9%E8%99%B9%E7%80%91%E5%B8%83&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261125",
-      "fullStartDate": "202611251600",
       "wallpaper": true
     }
   ]

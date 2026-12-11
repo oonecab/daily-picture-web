@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-US",
-  "fetchedAt": "2026-12-10T09:35:54.153Z",
+  "fetchedAt": "2026-12-11T10:54:29.294Z",
   "images": [
+    {
+      "id": "OHR.ChoptaTrek_EN-US2628208207",
+      "market": "en-US",
+      "date": "2026-12-11",
+      "title": "Celebrating nature's giants",
+      "description": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India",
+      "credit": "© anand purohit/Getty Images",
+      "copyright": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=international+mountain+day&form=hpcapt&filters=HpDate%3a%2220261211_0800%22",
+      "originalDate": "20261211",
+      "fullStartDate": "202612110800",
+      "wallpaper": true
+    },
     {
       "id": "OHR.CheshireDeer_EN-US3821670690",
       "market": "en-US",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Lake+Powell&form=hpcapt&filters=HpDate%3a%2220261127_0800%22",
       "originalDate": "20261127",
       "fullStartDate": "202611270800",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.WildTom_EN-US1069249609",
-      "market": "en-US",
-      "date": "2026-11-26",
-      "title": "Turkey twins",
-      "description": "Two wild tom turkeys",
-      "credit": "© davidsdodd/Getty Images",
-      "copyright": "Two wild tom turkeys (© davidsdodd/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Thanksgiving&form=hpcapt&filters=HpDate%3a%2220261126_0800%22",
-      "originalDate": "20261126",
-      "fullStartDate": "202611260800",
       "wallpaper": true
     }
   ]

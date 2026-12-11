@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "fr-FR",
-  "fetchedAt": "2026-12-10T09:35:54.389Z",
+  "fetchedAt": "2026-12-11T10:54:29.480Z",
   "images": [
+    {
+      "id": "OHR.ChoptaTrek_FR-FR3841166146",
+      "market": "fr-FR",
+      "date": "2026-12-11",
+      "title": "Célébration des géants",
+      "description": "Sommets himalayens depuis Chopta, Uttarakhand, Inde",
+      "credit": "© anand purohit/Getty Images",
+      "copyright": "Sommets himalayens depuis Chopta, Uttarakhand, Inde (© anand purohit/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=journ%C3%A9e+internationale+de+la+montagne&form=hpcapt&filters=HpDate%3a%2220261210_2300%22",
+      "originalDate": "20261210",
+      "fullStartDate": "202612102300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.CheshireDeer_FR-FR4942487795",
       "market": "fr-FR",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Lac+Powell&form=hpcapt&filters=HpDate%3a%2220261126_2300%22",
       "originalDate": "20261126",
       "fullStartDate": "202611262300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.RFHilo_FR-FR7467471346",
-      "market": "fr-FR",
-      "date": "2026-11-26",
-      "title": "Là où tombent les arcs-en-ciel",
-      "description": "Cascades Rainbow sur la rivière Wailuku, Hilo, Hawaï, États-Unis",
-      "credit": "© Peter Unger/Getty Images",
-      "copyright": "Cascades Rainbow sur la rivière Wailuku, Hilo, Hawaï, États-Unis (© Peter Unger/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Chutes+Rainbow+Wailuku+Hawa%C3%AF&form=hpcapt&filters=HpDate%3a%2220261125_2300%22",
-      "originalDate": "20261125",
-      "fullStartDate": "202611252300",
       "wallpaper": true
     }
   ]
