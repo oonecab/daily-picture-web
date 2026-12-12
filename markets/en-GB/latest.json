@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-GB",
-  "fetchedAt": "2026-12-11T10:54:29.341Z",
+  "fetchedAt": "2026-12-12T11:04:26.572Z",
   "images": [
+    {
+      "id": "OHR.PoinsettiaSparkle_EN-GB5331787987",
+      "market": "en-GB",
+      "date": "2026-12-12",
+      "title": "Hailing a festive favourite",
+      "description": "Poinsettia plant",
+      "credit": "© egiadone/Getty Images",
+      "copyright": "Poinsettia plant (© egiadone/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Poinsettia&form=hpcapt&filters=HpDate%3a%2220261212_0000%22",
+      "originalDate": "20261212",
+      "fullStartDate": "202612120000",
+      "wallpaper": true
+    },
     {
       "id": "OHR.ChoptaTrek_EN-GB2533391902",
       "market": "en-GB",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Prague+bridges&form=hpcapt&filters=HpDate%3a%2220261128_0000%22",
       "originalDate": "20261128",
       "fullStartDate": "202611280000",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.FaceCanyon_EN-GB5580459617",
-      "market": "en-GB",
-      "date": "2026-11-27",
-      "title": "Ribbons of grey and gold",
-      "description": "Butte at sunset, Face Canyon, Lake Powell, Utah, USA",
-      "credit": "© Jeff Foott/Minden",
-      "copyright": "Butte at sunset, Face Canyon, Lake Powell, Utah, USA (© Jeff Foott/Minden)",
-      "sourceUrl": "https://www.bing.com/search?q=Lake+Powell&form=hpcapt&filters=HpDate%3a%2220261127_0000%22",
-      "originalDate": "20261127",
-      "fullStartDate": "202611270000",
       "wallpaper": true
     }
   ]

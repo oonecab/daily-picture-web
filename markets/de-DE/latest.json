@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-11T10:54:29.436Z",
+  "fetchedAt": "2026-12-12T11:04:26.627Z",
   "images": [
+    {
+      "id": "OHR.PoinsettiaSparkle_DE-DE6577030314",
+      "market": "de-DE",
+      "date": "2026-12-12",
+      "title": "Klassiker der Weihnachtszeit",
+      "description": "Weihnachtsstern",
+      "credit": "© egiadone/Getty Images",
+      "copyright": "Weihnachtsstern (© egiadone/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Weihnachtsstern+Pflanze&form=hpcapt&filters=HpDate%3a%2220261211_2300%22",
+      "originalDate": "20261211",
+      "fullStartDate": "202612112300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.ChoptaTrek_DE-DE6079611070",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Prager+Br%C3%BCcken&form=hpcapt&filters=HpDate%3a%2220261127_2300%22",
       "originalDate": "20261127",
       "fullStartDate": "202611272300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.FaceCanyon_DE-DE8985806432",
-      "market": "de-DE",
-      "date": "2026-11-27",
-      "title": "Streifen in Grau und Gold",
-      "description": "Butte bei Sonnenuntergang, Face Canyon, Lake Powell, Utah, USA",
-      "credit": "© Jeff Foott/Minden",
-      "copyright": "Butte bei Sonnenuntergang, Face Canyon, Lake Powell, Utah, USA (© Jeff Foott/Minden)",
-      "sourceUrl": "https://www.bing.com/search?q=Lake+Powell+Stausee&form=hpcapt&filters=HpDate%3a%2220261126_2300%22",
-      "originalDate": "20261126",
-      "fullStartDate": "202611262300",
       "wallpaper": true
     }
   ]

@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-12-11T10:54:29.179Z",
+  "fetchedAt": "2026-12-12T11:04:26.466Z",
   "images": [
+    {
+      "id": "OHR.PoinsettiaSparkle_ZH-CN6550906902",
+      "market": "zh-CN",
+      "date": "2026-12-12",
+      "title": "礼赞节日宠儿",
+      "description": "一品红植株",
+      "credit": "© egiadone/Getty Images",
+      "copyright": "一品红植株 (© egiadone/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E4%B8%80%E5%93%81%E7%BA%A2%E6%A4%8D%E6%A0%AA&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261211",
+      "fullStartDate": "202612111600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.ChoptaTrek_ZH-CN8677683769",
       "market": "zh-CN",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E5%B8%83%E6%8B%89%E6%A0%BC%E7%9A%84%E6%A1%A5%E6%A2%81&form=hpcapt&mkt=zh-cn",
       "originalDate": "20261127",
       "fullStartDate": "202611271600",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.FaceCanyon_ZH-CN9505064248",
-      "market": "zh-CN",
-      "date": "2026-11-27",
-      "title": "灰金交织的峡谷",
-      "description": "夕阳下的孤峰，鲍威尔湖脸峡谷，犹他州，美国",
-      "credit": "© Jeff Foott/Minden",
-      "copyright": "夕阳下的孤峰，鲍威尔湖脸峡谷，犹他州，美国 (© Jeff Foott/Minden)",
-      "sourceUrl": "https://www.bing.com/search?q=%E9%B2%8D%E5%A8%81%E5%B0%94%E6%B9%96&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261126",
-      "fullStartDate": "202611261600",
       "wallpaper": true
     }
   ]

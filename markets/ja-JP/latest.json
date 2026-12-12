@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "ja-JP",
-  "fetchedAt": "2026-12-11T10:54:29.389Z",
+  "fetchedAt": "2026-12-12T11:04:26.601Z",
   "images": [
+    {
+      "id": "OHR.PoinsettiaSparkle_JA-JP4741328257",
+      "market": "ja-JP",
+      "date": "2026-12-12",
+      "title": "クリスマスの人気者",
+      "description": "ポインセチア",
+      "credit": "© egiadone/Getty Images",
+      "copyright": "ポインセチア (© egiadone/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E3%83%9D%E3%82%A4%E3%83%B3%E3%82%BB%E3%83%81%E3%82%A2&form=hpcapt&filters=HpDate%3a%2220261211_1500%22",
+      "originalDate": "20261211",
+      "fullStartDate": "202612111500",
+      "wallpaper": true
+    },
     {
       "id": "OHR.ChoptaTrek_JA-JP4158556928",
       "market": "ja-JP",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E3%83%97%E3%83%A9%E3%83%8F+%E6%A9%8B&form=hpcapt&filters=HpDate%3a%2220261127_1500%22",
       "originalDate": "20261127",
       "fullStartDate": "202611271500",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.FaceCanyon_JA-JP4501981808",
-      "market": "ja-JP",
-      "date": "2026-11-27",
-      "title": "灰色と黄金色が織りなす風景",
-      "description": "夕暮れの岩山、フェイス・キャニオン、パウエル湖、ユタ州、アメリカ",
-      "credit": "© Jeff Foott/Minden",
-      "copyright": "夕暮れの岩山、フェイス・キャニオン、パウエル湖、ユタ州、アメリカ (© Jeff Foott/Minden)",
-      "sourceUrl": "https://www.bing.com/search?q=%E3%83%91%E3%82%A6%E3%82%A8%E3%83%AB%E6%B9%96&form=hpcapt&filters=HpDate%3a%2220261126_1500%22",
-      "originalDate": "20261126",
-      "fullStartDate": "202611261500",
       "wallpaper": true
     }
   ]

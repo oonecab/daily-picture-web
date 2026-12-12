@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "fr-FR",
-  "fetchedAt": "2026-12-11T10:54:29.480Z",
+  "fetchedAt": "2026-12-12T11:04:26.650Z",
   "images": [
+    {
+      "id": "OHR.PoinsettiaSparkle_FR-FR3663926591",
+      "market": "fr-FR",
+      "date": "2026-12-12",
+      "title": "L’incontournable des fêtes de fin d'année",
+      "description": "Poinsettia, l’étoile de Noël",
+      "credit": "© egiadone/Getty Images",
+      "copyright": "Poinsettia, l’étoile de Noël (© egiadone/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Poinsettia&form=hpcapt&filters=HpDate%3a%2220261211_2300%22",
+      "originalDate": "20261211",
+      "fullStartDate": "202612112300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.ChoptaTrek_FR-FR3841166146",
       "market": "fr-FR",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Prague+ponts&form=hpcapt&filters=HpDate%3a%2220261127_2300%22",
       "originalDate": "20261127",
       "fullStartDate": "202611272300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.FaceCanyon_FR-FR9763207069",
-      "market": "fr-FR",
-      "date": "2026-11-27",
-      "title": "Rubans gris et or",
-      "description": "Coucher du soleil sur Face Canyon, Lac Powell, Utah, États-Unis",
-      "credit": "© Jeff Foott/Minden",
-      "copyright": "Coucher du soleil sur Face Canyon, Lac Powell, Utah, États-Unis (© Jeff Foott/Minden)",
-      "sourceUrl": "https://www.bing.com/search?q=Lac+Powell&form=hpcapt&filters=HpDate%3a%2220261126_2300%22",
-      "originalDate": "20261126",
-      "fullStartDate": "202611262300",
       "wallpaper": true
     }
   ]
