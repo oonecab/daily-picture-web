@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "ja-JP",
-  "fetchedAt": "2026-12-12T11:04:26.601Z",
+  "fetchedAt": "2026-12-13T09:06:19.421Z",
   "images": [
+    {
+      "id": "OHR.FourGait_JA-JP4928603182",
+      "market": "ja-JP",
+      "date": "2026-12-13",
+      "title": "小さくてもたくましい",
+      "description": "夕暮れのアイスランドホース",
+      "credit": "© Jude Limage/Getty Images",
+      "copyright": "夕暮れのアイスランドホース (© Jude Limage/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E3%82%A2%E3%82%A4%E3%82%B9%E3%83%A9%E3%83%B3%E3%83%89%E3%83%9B%E3%83%BC%E3%82%B9&form=hpcapt&filters=HpDate%3a%2220261212_1500%22",
+      "originalDate": "20261212",
+      "fullStartDate": "202612121500",
+      "wallpaper": true
+    },
     {
       "id": "OHR.PoinsettiaSparkle_JA-JP4741328257",
       "market": "ja-JP",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E3%82%BD%E3%83%9E%E3%83%AD%E3%82%A4+%E3%83%8E%E3%83%AB%E3%82%A6%E3%82%A7%E3%83%BC&form=hpcapt&filters=HpDate%3a%2220261128_1500%22",
       "originalDate": "20261128",
       "fullStartDate": "202611281500",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.VltavaPrague_JA-JP5027997170",
-      "market": "ja-JP",
-      "date": "2026-11-28",
-      "title": "歴史をつなぐ橋",
-      "description": "旧市街とヴルタヴァ川、プラハ、チェコ",
-      "credit": "© Lara_Uhryn/Getty Images",
-      "copyright": "旧市街とヴルタヴァ川、プラハ、チェコ (© Lara_Uhryn/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E3%83%97%E3%83%A9%E3%83%8F+%E6%A9%8B&form=hpcapt&filters=HpDate%3a%2220261127_1500%22",
-      "originalDate": "20261127",
-      "fullStartDate": "202611271500",
       "wallpaper": true
     }
   ]

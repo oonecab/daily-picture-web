@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-12-12T11:04:26.466Z",
+  "fetchedAt": "2026-12-13T09:06:19.264Z",
   "images": [
+    {
+      "id": "OHR.FourGait_ZH-CN9285391293",
+      "market": "zh-CN",
+      "date": "2026-12-13",
+      "title": "身形虽小，强健坚韧",
+      "description": "夕阳下的冰岛马",
+      "credit": "© Jude Limage/Getty Images",
+      "copyright": "夕阳下的冰岛马 (© Jude Limage/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E5%86%B0%E5%B2%9B%E9%A9%AC&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261212",
+      "fullStartDate": "202612121600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.PoinsettiaSparkle_ZH-CN6550906902",
       "market": "zh-CN",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E7%B4%A2%E9%A9%AC%E8%8B%A5%E4%BC%8A%E5%B2%9B+%E6%8C%AA%E5%A8%81&form=hpcapt&mkt=zh-cn",
       "originalDate": "20261128",
       "fullStartDate": "202611281600",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.VltavaPrague_ZH-CN9898139716",
-      "market": "zh-CN",
-      "date": "2026-11-28",
-      "title": "跨越时光的桥梁",
-      "description": "捷克布拉格老城区与伏尔塔瓦河",
-      "credit": "© Lara_Uhryn/Getty Images",
-      "copyright": "捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E5%B8%83%E6%8B%89%E6%A0%BC%E7%9A%84%E6%A1%A5%E6%A2%81&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261127",
-      "fullStartDate": "202611271600",
       "wallpaper": true
     }
   ]

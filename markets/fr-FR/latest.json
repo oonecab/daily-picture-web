@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "fr-FR",
-  "fetchedAt": "2026-12-12T11:04:26.650Z",
+  "fetchedAt": "2026-12-13T09:06:19.484Z",
   "images": [
+    {
+      "id": "OHR.FourGait_FR-FR2546458116",
+      "market": "fr-FR",
+      "date": "2026-12-13",
+      "title": "Petit mais robuste",
+      "description": "Chevaux islandais au coucher de soleil",
+      "credit": "© Jude Limage/Getty Images",
+      "copyright": "Chevaux islandais au coucher de soleil (© Jude Limage/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=cheval+islandais&form=hpcapt&filters=HpDate%3a%2220261212_2300%22",
+      "originalDate": "20261212",
+      "fullStartDate": "202612122300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.PoinsettiaSparkle_FR-FR3663926591",
       "market": "fr-FR",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Sommar%C3%B8y+Norv%C3%A8ge&form=hpcapt&filters=HpDate%3a%2220261128_2300%22",
       "originalDate": "20261128",
       "fullStartDate": "202611282300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.VltavaPrague_FR-FR4286783845",
-      "market": "fr-FR",
-      "date": "2026-11-28",
-      "title": "De pont en pont",
-      "description": "Vieille ville et rivière Vltava, Prague, Tchéquie",
-      "credit": "© Lara_Uhryn/Getty Images",
-      "copyright": "Vieille ville et rivière Vltava, Prague, Tchéquie (© Lara_Uhryn/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Prague+ponts&form=hpcapt&filters=HpDate%3a%2220261127_2300%22",
-      "originalDate": "20261127",
-      "fullStartDate": "202611272300",
       "wallpaper": true
     }
   ]

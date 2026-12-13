@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-GB",
-  "fetchedAt": "2026-12-12T11:04:26.572Z",
+  "fetchedAt": "2026-12-13T09:06:19.390Z",
   "images": [
+    {
+      "id": "OHR.FourGait_EN-GB6155029168",
+      "market": "en-GB",
+      "date": "2026-12-13",
+      "title": "Small but sturdy",
+      "description": "Icelandic horses at sunset",
+      "credit": "© Jude Limage/Getty Images",
+      "copyright": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0000%22",
+      "originalDate": "20261213",
+      "fullStartDate": "202612130000",
+      "wallpaper": true
+    },
     {
       "id": "OHR.PoinsettiaSparkle_EN-GB5331787987",
       "market": "en-GB",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Sommar%C3%B8y+Norway&form=hpcapt&filters=HpDate%3a%2220261129_0000%22",
       "originalDate": "20261129",
       "fullStartDate": "202611290000",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.VltavaPrague_EN-GB9335121200",
-      "market": "en-GB",
-      "date": "2026-11-28",
-      "title": "Bridges through time",
-      "description": "Old town and Vltava River, Prague, Czechia",
-      "credit": "© Lara_Uhryn/Getty Images",
-      "copyright": "Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Prague+bridges&form=hpcapt&filters=HpDate%3a%2220261128_0000%22",
-      "originalDate": "20261128",
-      "fullStartDate": "202611280000",
       "wallpaper": true
     }
   ]

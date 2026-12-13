@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-12T11:04:26.627Z",
+  "fetchedAt": "2026-12-13T09:06:19.454Z",
   "images": [
+    {
+      "id": "OHR.FourGait_DE-DE2565840557",
+      "market": "de-DE",
+      "date": "2026-12-13",
+      "title": "Klein, aber oho!",
+      "description": "Islandpferde bei Sonnenuntergang",
+      "credit": "© Jude Limage/Getty Images",
+      "copyright": "Islandpferde bei Sonnenuntergang (© Jude Limage/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Islandpferde&form=hpcapt&filters=HpDate%3a%2220261212_2300%22",
+      "originalDate": "20261212",
+      "fullStartDate": "202612122300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.PoinsettiaSparkle_DE-DE6577030314",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Sommar%C3%B8y+Norwegen&form=hpcapt&filters=HpDate%3a%2220261128_2300%22",
       "originalDate": "20261128",
       "fullStartDate": "202611282300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.VltavaPrague_DE-DE9849101774",
-      "market": "de-DE",
-      "date": "2026-11-28",
-      "title": "Brücken in die Vergangenheit",
-      "description": "Altstadt und Moldau, Prag, Tschechien",
-      "credit": "© Lara_Uhryn/Getty Images",
-      "copyright": "Altstadt und Moldau, Prag, Tschechien (© Lara_Uhryn/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Prager+Br%C3%BCcken&form=hpcapt&filters=HpDate%3a%2220261127_2300%22",
-      "originalDate": "20261127",
-      "fullStartDate": "202611272300",
       "wallpaper": true
     }
   ]
