@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "ja-JP",
-  "fetchedAt": "2026-12-13T09:06:19.421Z",
+  "fetchedAt": "2026-12-14T09:30:55.463Z",
   "images": [
+    {
+      "id": "OHR.CarduelisFlammea_JA-JP5126709913",
+      "market": "ja-JP",
+      "date": "2026-12-14",
+      "title": "冬の野鳥を探して",
+      "description": "吹雪の中、ハンノキの枝にとまるベニヒワ、ニューヨーク",
+      "credit": "© Marie Read/Minden Pictures",
+      "copyright": "吹雪の中、ハンノキの枝にとまるベニヒワ、ニューヨーク (© Marie Read/Minden Pictures)",
+      "sourceUrl": "https://www.bing.com/search?q=%E3%83%99%E3%83%8B%E3%83%92%E3%83%AF&form=hpcapt&filters=HpDate%3a%2220261213_1500%22",
+      "originalDate": "20261213",
+      "fullStartDate": "202612131500",
+      "wallpaper": true
+    },
     {
       "id": "OHR.FourGait_JA-JP4928603182",
       "market": "ja-JP",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E3%82%AF%E3%82%A4%E3%83%A9%E3%83%B3%E3%82%B0+%E3%82%B9%E3%82%AB%E3%82%A4%E5%B3%B6&form=hpcapt&filters=HpDate%3a%2220261129_1500%22",
       "originalDate": "20261129",
       "fullStartDate": "202611291500",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.SommaroyBridge_JA-JP5698715932",
-      "market": "ja-JP",
-      "date": "2026-11-29",
-      "title": "海を渡る一本の橋",
-      "description": "上空から見たソマロイ橋、トロムソ、ノルウェー",
-      "credit": "© Roberto Moiola/Sysaworld/Getty Images",
-      "copyright": "上空から見たソマロイ橋、トロムソ、ノルウェー (© Roberto Moiola/Sysaworld/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E3%82%BD%E3%83%9E%E3%83%AD%E3%82%A4+%E3%83%8E%E3%83%AB%E3%82%A6%E3%82%A7%E3%83%BC&form=hpcapt&filters=HpDate%3a%2220261128_1500%22",
-      "originalDate": "20261128",
-      "fullStartDate": "202611281500",
       "wallpaper": true
     }
   ]

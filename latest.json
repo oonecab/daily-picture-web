@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-12-13T09:06:19.264Z",
+  "fetchedAt": "2026-12-14T09:30:55.335Z",
   "images": [
+    {
+      "id": "OHR.CarduelisFlammea_ZH-CN6704504459",
+      "market": "zh-CN",
+      "date": "2026-12-14",
+      "title": "观鸟爱好者，集合！",
+      "description": "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国",
+      "credit": "© Marie Read/Minden Pictures",
+      "copyright": "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)",
+      "sourceUrl": "https://www.bing.com/search?q=%E6%9C%B1%E9%A1%B6%E9%9B%80&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261213",
+      "fullStartDate": "202612131600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.FourGait_ZH-CN9285391293",
       "market": "zh-CN",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E8%8B%8F%E6%A0%BC%E5%85%B0%E6%96%AF%E5%87%AF%E5%B2%9B%E7%89%B9%E7%BD%97%E7%89%B9%E5%B0%BC%E4%BB%80%E5%8D%8A%E5%B2%9B&form=hpcapt&mkt=zh-cn",
       "originalDate": "20261129",
       "fullStartDate": "202611291600",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.SommaroyBridge_ZH-CN0060105443",
-      "market": "zh-CN",
-      "date": "2026-11-29",
-      "title": "掠过海面",
-      "description": "俯瞰挪威特罗姆瑟的索马若伊大桥",
-      "credit": "© Roberto Moiola/Sysaworld/Getty Images",
-      "copyright": "俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E7%B4%A2%E9%A9%AC%E8%8B%A5%E4%BC%8A%E5%B2%9B+%E6%8C%AA%E5%A8%81&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261128",
-      "fullStartDate": "202611281600",
       "wallpaper": true
     }
   ]

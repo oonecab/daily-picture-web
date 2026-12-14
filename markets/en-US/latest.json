@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-US",
-  "fetchedAt": "2026-12-13T09:06:19.358Z",
+  "fetchedAt": "2026-12-14T09:30:55.404Z",
   "images": [
+    {
+      "id": "OHR.CarduelisFlammea_EN-US3173535785",
+      "market": "en-US",
+      "date": "2026-12-14",
+      "title": "Birdwatchers assemble!",
+      "description": "Common redpoll perched in alder during a snowstorm in New York",
+      "credit": "© Marie Read/Minden Pictures",
+      "copyright": "Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)",
+      "sourceUrl": "https://www.bing.com/search?q=redpoll&form=hpcapt&filters=HpDate%3a%2220261214_0800%22",
+      "originalDate": "20261214",
+      "fullStartDate": "202612140800",
+      "wallpaper": true
+    },
     {
       "id": "OHR.FourGait_EN-US3037551528",
       "market": "en-US",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=St+Andrew%27s+Day&form=hpcapt&filters=HpDate%3a%2220261130_0800%22",
       "originalDate": "20261130",
       "fullStartDate": "202611300800",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.SommaroyBridge_EN-US6643887924",
-      "market": "en-US",
-      "date": "2026-11-29",
-      "title": "Skimming the sea",
-      "description": "Sommarøy Bridge from above, Tromso, Norway",
-      "credit": "© Roberto Moiola/Sysaworld/Getty Images",
-      "copyright": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Sommar%C3%B8y+Norway&form=hpcapt&filters=HpDate%3a%2220261129_0800%22",
-      "originalDate": "20261129",
-      "fullStartDate": "202611290800",
       "wallpaper": true
     }
   ]
