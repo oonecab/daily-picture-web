@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-12-14T09:30:55.335Z",
+  "fetchedAt": "2026-12-15T15:25:05.162Z",
   "images": [
+    {
+      "id": "OHR.BlackForest_ZH-CN0985743298",
+      "market": "zh-CN",
+      "date": "2026-12-15",
+      "title": "黑森林中的璀璨灯火",
+      "description": "圣诞集市，拉芬纳峡谷，黑森林，德国",
+      "credit": "© Arnulf Hettrich/Getty Images",
+      "copyright": "圣诞集市，拉芬纳峡谷，黑森林，德国 (© Arnulf Hettrich/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E6%8B%89%E8%8A%AC%E7%BA%B3%E5%B3%A1%E8%B0%B7%E5%9C%A3%E8%AF%9E%E9%9B%86%E5%B8%82&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261214",
+      "fullStartDate": "202612141600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.CarduelisFlammea_ZH-CN6704504459",
       "market": "zh-CN",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E5%8D%97%E6%9E%81%E6%B4%B2%E6%97%A5&form=hpcapt&mkt=zh-cn",
       "originalDate": "20261130",
       "fullStartDate": "202611301600",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.QuiraingSkye_ZH-CN0793055710",
-      "market": "zh-CN",
-      "date": "2026-11-30",
-      "title": "滑移中的斯凯岛",
-      "description": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰",
-      "credit": "© Matt Anderson Photography/Getty Images",
-      "copyright": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E8%8B%8F%E6%A0%BC%E5%85%B0%E6%96%AF%E5%87%AF%E5%B2%9B%E7%89%B9%E7%BD%97%E7%89%B9%E5%B0%BC%E4%BB%80%E5%8D%8A%E5%B2%9B&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261129",
-      "fullStartDate": "202611291600",
       "wallpaper": true
     }
   ]

@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-GB",
-  "fetchedAt": "2026-12-14T09:30:55.432Z",
+  "fetchedAt": "2026-12-15T15:25:05.295Z",
   "images": [
+    {
+      "id": "OHR.BlackForest_EN-GB4434009711",
+      "market": "en-GB",
+      "date": "2026-12-15",
+      "title": "Aglow in the Black Forest",
+      "description": "Christmas market in the Ravenna Gorge, Black Forest, Germany",
+      "credit": "© Arnulf Hettrich/Getty Images",
+      "copyright": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=hpcapt&filters=HpDate%3a%2220261215_0000%22",
+      "originalDate": "20261215",
+      "fullStartDate": "202612150000",
+      "wallpaper": true
+    },
     {
       "id": "OHR.CarduelisFlammea_EN-GB5914540584",
       "market": "en-GB",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Antarctica+Day&form=hpcapt&filters=HpDate%3a%2220261201_0000%22",
       "originalDate": "20261201",
       "fullStartDate": "202612010000",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.QuiraingSkye_EN-GB0968932187",
-      "market": "en-GB",
-      "date": "2026-11-30",
-      "title": "Skye's sliding landscape",
-      "description": "The Quiraing, Trotternish, Isle of Skye, Scotland",
-      "credit": "© Matt Anderson Photography/Getty Images",
-      "copyright": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=St+Andrew%27s+Day&form=hpcapt&filters=HpDate%3a%2220261130_0000%22",
-      "originalDate": "20261130",
-      "fullStartDate": "202611300000",
       "wallpaper": true
     }
   ]

@@ -1,8 +1,34 @@
 {
   "schemaVersion": 1,
   "market": "ja-JP",
-  "fetchedAt": "2026-12-14T09:30:55.463Z",
+  "fetchedAt": "2026-12-15T15:25:05.320Z",
   "images": [
+    {
+      "id": "OHR.Pokljuka_JA-JP0642522909",
+      "market": "ja-JP",
+      "date": "2026-12-16",
+      "title": "雪山を染める朝の光",
+      "description": "朝日に照らされるトウヒの森と山々、ポクリュカ、スロベニア",
+      "credit": "© 24K-Production/Alamy",
+      "copyright": "朝日に照らされるトウヒの森と山々、ポクリュカ、スロベニア (© 24K-Production/Alamy)",
+      "sourceUrl": "https://www.bing.com/search?q=%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%A5%E3%82%AB&form=hpcapt&filters=HpDate%3a%2220261215_1500%22",
+      "originalDate": "20261215",
+      "fullStartDate": "202612151500",
+      "wallpaper": true
+    },
+    {
+      "id": "OHR.BlackForest_JA-JP5336373925",
+      "market": "ja-JP",
+      "date": "2026-12-15",
+      "title": "光に包まれる黒い森",
+      "description": "ラヴェンナ渓谷のクリスマスマーケット、シュヴァルツヴァルト、ドイツ",
+      "credit": "© Arnulf Hettrich/Getty Images",
+      "copyright": "ラヴェンナ渓谷のクリスマスマーケット、シュヴァルツヴァルト、ドイツ (© Arnulf Hettrich/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E3%83%A9%E3%83%B4%E3%82%A7%E3%83%B3%E3%83%8A%E6%B8%93%E8%B0%B7+%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88&form=hpcapt&filters=HpDate%3a%2220261214_1500%22",
+      "originalDate": "20261214",
+      "fullStartDate": "202612141500",
+      "wallpaper": true
+    },
     {
       "id": "OHR.CarduelisFlammea_JA-JP5126709913",
       "market": "ja-JP",
@@ -170,32 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E3%83%90%E3%83%AC%E3%83%83%E3%82%BF+%E3%83%9E%E3%83%AB%E3%82%BF&form=hpcapt&filters=HpDate%3a%2220261201_1500%22",
       "originalDate": "20261201",
       "fullStartDate": "202612011500",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.EmperorAntarctica_JA-JP6380186191",
-      "market": "ja-JP",
-      "date": "2026-12-01",
-      "title": "氷の大地に暮らす皇帝たち",
-      "description": "コウテイペンギン、クイーンモードランド、南極",
-      "credit": "© Stefan Christmann/Nature Picture Library",
-      "copyright": "コウテイペンギン、クイーンモードランド、南極 (© Stefan Christmann/Nature Picture Library)",
-      "sourceUrl": "https://www.bing.com/search?q=%E3%82%B3%E3%82%A6%E3%83%86%E3%82%A4%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3&form=hpcapt&filters=HpDate%3a%2220261130_1500%22",
-      "originalDate": "20261130",
-      "fullStartDate": "202611301500",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.QuiraingSkye_JA-JP6082295235",
-      "market": "ja-JP",
-      "date": "2026-11-30",
-      "title": "今も動き続ける大地",
-      "description": "クイラング、トロッターニッシュ半島、スカイ島、スコットランド",
-      "credit": "© Matt Anderson Photography/Getty Images",
-      "copyright": "クイラング、トロッターニッシュ半島、スカイ島、スコットランド (© Matt Anderson Photography/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E3%82%AF%E3%82%A4%E3%83%A9%E3%83%B3%E3%82%B0+%E3%82%B9%E3%82%AB%E3%82%A4%E5%B3%B6&form=hpcapt&filters=HpDate%3a%2220261129_1500%22",
-      "originalDate": "20261129",
-      "fullStartDate": "202611291500",
       "wallpaper": true
     }
   ]

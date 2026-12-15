@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "fr-FR",
-  "fetchedAt": "2026-12-14T09:30:55.516Z",
+  "fetchedAt": "2026-12-15T15:25:05.404Z",
   "images": [
+    {
+      "id": "OHR.BlackForest_FR-FR3926410664",
+      "market": "fr-FR",
+      "date": "2026-12-15",
+      "title": "La Forêt-Noire s'illumine",
+      "description": "Marché de Noël dans les gorges de Ravenna, Forêt-Noire, Allemagne",
+      "credit": "© Arnulf Hettrich/Getty Images",
+      "copyright": "Marché de Noël dans les gorges de Ravenna, Forêt-Noire, Allemagne (© Arnulf Hettrich/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Gorges+de+Ravenna+March%C3%A9+de+No%C3%ABl&form=hpcapt&filters=HpDate%3a%2220261214_2300%22",
+      "originalDate": "20261214",
+      "fullStartDate": "202612142300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.CarduelisFlammea_FR-FR3925503926",
       "market": "fr-FR",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Jour+de+l%27Antarctique&form=hpcapt&filters=HpDate%3a%2220261130_2300%22",
       "originalDate": "20261130",
       "fullStartDate": "202611302300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.QuiraingSkye_FR-FR9667514460",
-      "market": "fr-FR",
-      "date": "2026-11-30",
-      "title": "Géologie en mouvement",
-      "description": "Le Quiraing, Trotternish, Île de Skye, Écosse",
-      "credit": "© Matt Anderson Photography/Getty Images",
-      "copyright": "Le Quiraing, Trotternish, Île de Skye, Écosse (© Matt Anderson Photography/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Le+Quiraing%2c+%C3%8Ele+de+Skye&form=hpcapt&filters=HpDate%3a%2220261129_2300%22",
-      "originalDate": "20261129",
-      "fullStartDate": "202611292300",
       "wallpaper": true
     }
   ]
