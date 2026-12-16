@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "fr-FR",
-  "fetchedAt": "2026-12-15T15:25:05.404Z",
+  "fetchedAt": "2026-12-16T09:30:03.775Z",
   "images": [
+    {
+      "id": "OHR.Pokljuka_FR-FR7265785805",
+      "market": "fr-FR",
+      "date": "2026-12-16",
+      "title": "Neige et lueur alpine",
+      "description": "Forêt d'épicéas au lever du soleil, Pokljuka, Slovénie",
+      "credit": "© 24K-Production/Alamy",
+      "copyright": "Forêt d'épicéas au lever du soleil, Pokljuka, Slovénie (© 24K-Production/Alamy)",
+      "sourceUrl": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261215_2300%22",
+      "originalDate": "20261215",
+      "fullStartDate": "202612152300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.BlackForest_FR-FR3926410664",
       "market": "fr-FR",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=la+valette+malte&form=hpcapt&filters=HpDate%3a%2220261201_2300%22",
       "originalDate": "20261201",
       "fullStartDate": "202612012300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.EmperorAntarctica_FR-FR3759602204",
-      "market": "fr-FR",
-      "date": "2026-12-01",
-      "title": "Le royaume des empereurs",
-      "description": "Manchots empereurs, Terre de la Reine Maud, Antarctique",
-      "credit": "© Stefan Christmann/Nature Picture Library",
-      "copyright": "Manchots empereurs, Terre de la Reine Maud, Antarctique (© Stefan Christmann/Nature Picture Library)",
-      "sourceUrl": "https://www.bing.com/search?q=Jour+de+l%27Antarctique&form=hpcapt&filters=HpDate%3a%2220261130_2300%22",
-      "originalDate": "20261130",
-      "fullStartDate": "202611302300",
       "wallpaper": true
     }
   ]

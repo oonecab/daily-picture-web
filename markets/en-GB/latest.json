@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-GB",
-  "fetchedAt": "2026-12-15T15:25:05.295Z",
+  "fetchedAt": "2026-12-16T09:30:03.669Z",
   "images": [
+    {
+      "id": "OHR.Pokljuka_EN-GB4286241229",
+      "market": "en-GB",
+      "date": "2026-12-16",
+      "title": "Snow and alpenglow",
+      "description": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia",
+      "credit": "© 24K-Production/Alamy",
+      "copyright": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)",
+      "sourceUrl": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261216_0000%22",
+      "originalDate": "20261216",
+      "fullStartDate": "202612160000",
+      "wallpaper": true
+    },
     {
       "id": "OHR.BlackForest_EN-GB4434009711",
       "market": "en-GB",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=valletta+malta&form=hpcapt&filters=HpDate%3a%2220261202_0000%22",
       "originalDate": "20261202",
       "fullStartDate": "202612020000",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.EmperorAntarctica_EN-GB9528770369",
-      "market": "en-GB",
-      "date": "2026-12-01",
-      "title": "Home of the emperors",
-      "description": "Emperor penguins, Queen Maud Land, Antarctica",
-      "credit": "© Stefan Christmann/Nature Picture Library",
-      "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
-      "sourceUrl": "https://www.bing.com/search?q=Antarctica+Day&form=hpcapt&filters=HpDate%3a%2220261201_0000%22",
-      "originalDate": "20261201",
-      "fullStartDate": "202612010000",
       "wallpaper": true
     }
   ]

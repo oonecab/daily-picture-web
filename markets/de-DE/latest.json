@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-15T15:25:05.345Z",
+  "fetchedAt": "2026-12-16T09:30:03.752Z",
   "images": [
+    {
+      "id": "OHR.Pokljuka_DE-DE2443966192",
+      "market": "de-DE",
+      "date": "2026-12-16",
+      "title": "Schnee und Alpenglühen",
+      "description": "Fichtenwald und Berge bei Sonnenaufgang, Pokljuka, Slowenien",
+      "credit": "© 24K-Production/Alamy",
+      "copyright": "Fichtenwald und Berge bei Sonnenaufgang, Pokljuka, Slowenien (© 24K-Production/Alamy)",
+      "sourceUrl": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261215_2300%22",
+      "originalDate": "20261215",
+      "fullStartDate": "202612152300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.BlackForest_DE-DE5127964828",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Valletta%2c+Malta&form=hpcapt&filters=HpDate%3a%2220261201_2300%22",
       "originalDate": "20261201",
       "fullStartDate": "202612012300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.EmperorAntarctica_DE-DE3841709810",
-      "market": "de-DE",
-      "date": "2026-12-01",
-      "title": "Kaiserliches Reich",
-      "description": "Kaiserpinguine, Königin-Maud-Land, Antarktis",
-      "credit": "© Stefan Christmann/Nature Picture Library",
-      "copyright": "Kaiserpinguine, Königin-Maud-Land, Antarktis (© Stefan Christmann/Nature Picture Library)",
-      "sourceUrl": "https://www.bing.com/search?q=Antarktis-Tag&form=hpcapt&filters=HpDate%3a%2220261130_2300%22",
-      "originalDate": "20261130",
-      "fullStartDate": "202611302300",
       "wallpaper": true
     }
   ]
