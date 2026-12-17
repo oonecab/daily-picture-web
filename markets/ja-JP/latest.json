@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "ja-JP",
-  "fetchedAt": "2026-12-16T09:30:03.692Z",
+  "fetchedAt": "2026-12-17T01:46:52.342Z",
   "images": [
+    {
+      "id": "OHR.TadamiLineTrain_JA-JP0991078819",
+      "market": "ja-JP",
+      "date": "2026-12-17",
+      "title": "絶景を楽しむ列車の旅",
+      "description": "第一只見川橋梁、福島県、日本",
+      "credit": "© iStock/Getty Images Plus",
+      "copyright": "第一只見川橋梁、福島県、日本 (© iStock/Getty Images Plus)",
+      "sourceUrl": "https://www.bing.com/search?q=%E5%8F%AA%E8%A6%8B%E7%B7%9A+%E6%97%A5%E6%9C%AC&form=hpcapt&filters=HpDate%3a%2220261216_1500%22",
+      "originalDate": "20261216",
+      "fullStartDate": "202612161500",
+      "wallpaper": true
+    },
     {
       "id": "OHR.Pokljuka_JA-JP0642522909",
       "market": "ja-JP",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E3%83%A9%E3%83%B3%E3%82%BF%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92&form=hpcapt&filters=HpDate%3a%2220261202_1500%22",
       "originalDate": "20261202",
       "fullStartDate": "202612021500",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.ValettaSunrise_JA-JP6687467601",
-      "market": "ja-JP",
-      "date": "2026-12-02",
-      "title": "朝日に染まるバレッタ",
-      "description": "歴史ある街バレッタ、マルタ",
-      "credit": "© RudyBalasko/Getty Images",
-      "copyright": "歴史ある街バレッタ、マルタ (© RudyBalasko/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E3%83%90%E3%83%AC%E3%83%83%E3%82%BF+%E3%83%9E%E3%83%AB%E3%82%BF&form=hpcapt&filters=HpDate%3a%2220261201_1500%22",
-      "originalDate": "20261201",
-      "fullStartDate": "202612011500",
       "wallpaper": true
     }
   ]

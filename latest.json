@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-12-16T09:30:03.567Z",
+  "fetchedAt": "2026-12-17T01:46:52.174Z",
   "images": [
+    {
+      "id": "OHR.TadamiLineTrain_ZH-CN5194778899",
+      "market": "zh-CN",
+      "date": "2026-12-17",
+      "title": "沿途皆是风景",
+      "description": "第一只见川桥梁，福岛县，日本",
+      "credit": "© iStock/Getty Images Plus",
+      "copyright": "第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)",
+      "sourceUrl": "https://www.bing.com/search?q=%E6%97%A5%E6%9C%AC%E5%8F%AA%E8%A7%81%E7%BA%BF&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261216",
+      "fullStartDate": "202612161600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.Pokljuka_ZH-CN4637610167",
       "market": "zh-CN",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E4%BC%A6%E6%BB%95%E6%B3%A2%E5%B0%94%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn",
       "originalDate": "20261202",
       "fullStartDate": "202612021600",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.ValettaSunrise_ZH-CN2806828520",
-      "market": "zh-CN",
-      "date": "2026-12-02",
-      "title": "瓦莱塔的黎明",
-      "description": "瓦莱塔历史名城，马耳他",
-      "credit": "© RudyBalasko/Getty Images",
-      "copyright": "瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E7%93%A6%E8%8E%B1%E5%A1%94+%E9%A9%AC%E8%80%B3%E4%BB%96&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261201",
-      "fullStartDate": "202612011600",
       "wallpaper": true
     }
   ]

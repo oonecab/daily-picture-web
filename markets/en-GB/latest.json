@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-GB",
-  "fetchedAt": "2026-12-16T09:30:03.669Z",
+  "fetchedAt": "2026-12-17T01:46:52.310Z",
   "images": [
+    {
+      "id": "OHR.TadamiLineTrain_EN-GB9947420568",
+      "market": "en-GB",
+      "date": "2026-12-17",
+      "title": "Taking the scenic route",
+      "description": "First Tadami River Bridge, Fukushima Prefecture, Japan",
+      "credit": "© iStock/Getty Images Plus",
+      "copyright": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
+      "sourceUrl": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261217_0000%22",
+      "originalDate": "20261217",
+      "fullStartDate": "202612170000",
+      "wallpaper": true
+    },
     {
       "id": "OHR.Pokljuka_EN-GB4286241229",
       "market": "en-GB",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261203_0000%22",
       "originalDate": "20261203",
       "fullStartDate": "202612030000",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.ValettaSunrise_EN-GB2954604986",
-      "market": "en-GB",
-      "date": "2026-12-02",
-      "title": "Dawn over Valletta",
-      "description": "The historic city of Valletta, Malta",
-      "credit": "© RudyBalasko/Getty Images",
-      "copyright": "The historic city of Valletta, Malta (© RudyBalasko/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=valletta+malta&form=hpcapt&filters=HpDate%3a%2220261202_0000%22",
-      "originalDate": "20261202",
-      "fullStartDate": "202612020000",
       "wallpaper": true
     }
   ]
