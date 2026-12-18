@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-GB",
-  "fetchedAt": "2026-12-17T01:46:52.310Z",
+  "fetchedAt": "2026-12-18T00:34:08.462Z",
   "images": [
+    {
+      "id": "OHR.PortoVenere_EN-GB4163386040",
+      "market": "en-GB",
+      "date": "2026-12-18",
+      "title": "The glow of inspiration",
+      "description": "Porto Venere, La Spezia, Italy",
+      "credit": "© Sean Pavone/Getty Images",
+      "copyright": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0000%22",
+      "originalDate": "20261218",
+      "fullStartDate": "202612180000",
+      "wallpaper": true
+    },
     {
       "id": "OHR.TadamiLineTrain_EN-GB9947420568",
       "market": "en-GB",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=international+cheetah+day&form=hpcapt&filters=HpDate%3a%2220261204_0000%22",
       "originalDate": "20261204",
       "fullStartDate": "202612040000",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.FicasBenghalensis_EN-GB5925866069",
-      "market": "en-GB",
-      "date": "2026-12-03",
-      "title": "Rooted in history",
-      "description": "Indian banyan tree on arch ruin, Ranthambore National Park, India",
-      "credit": "© Vincent Grafhorst/Minden Pictures",
-      "copyright": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)",
-      "sourceUrl": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261203_0000%22",
-      "originalDate": "20261203",
-      "fullStartDate": "202612030000",
       "wallpaper": true
     }
   ]

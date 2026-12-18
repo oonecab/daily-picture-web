@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-12-17T01:46:52.174Z",
+  "fetchedAt": "2026-12-18T00:34:08.328Z",
   "images": [
+    {
+      "id": "OHR.PortoVenere_ZH-CN2256584154",
+      "market": "zh-CN",
+      "date": "2026-12-18",
+      "title": "灵感闪耀的光芒",
+      "description": "韦内雷港，拉斯佩齐亚，意大利",
+      "credit": "© Sean Pavone/Getty Images",
+      "copyright": "韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E6%84%8F%E5%A4%A7%E5%88%A9%E6%8B%89%E6%96%AF%E4%BD%A9%E9%BD%90%E4%BA%9A%E9%9F%A6%E5%86%85%E9%9B%B7%E6%B8%AF&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261217",
+      "fullStartDate": "202612171600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.TadamiLineTrain_ZH-CN5194778899",
       "market": "zh-CN",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E5%9B%BD%E9%99%85%E7%8C%8E%E8%B1%B9%E6%97%A5&form=hpcapt&mkt=zh-cn",
       "originalDate": "20261203",
       "fullStartDate": "202612031600",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.FicasBenghalensis_ZH-CN3012138144",
-      "market": "zh-CN",
-      "date": "2026-12-03",
-      "title": "扎根历史",
-      "description": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度",
-      "credit": "© Vincent Grafhorst/Minden Pictures",
-      "copyright": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
-      "sourceUrl": "https://www.bing.com/search?q=%E4%BC%A6%E6%BB%95%E6%B3%A2%E5%B0%94%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261202",
-      "fullStartDate": "202612021600",
       "wallpaper": true
     }
   ]

@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-17T01:46:52.376Z",
+  "fetchedAt": "2026-12-18T00:34:08.553Z",
   "images": [
+    {
+      "id": "OHR.PortoVenere_DE-DE6629367553",
+      "market": "de-DE",
+      "date": "2026-12-18",
+      "title": "Glänzende Inspiration",
+      "description": "Porto Venere, La Spezia, Italien",
+      "credit": "© Sean Pavone/Getty Images",
+      "copyright": "Porto Venere, La Spezia, Italien (© Sean Pavone/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Porto+Venere%2c+La+Spezia%2c+Italien&form=hpcapt&filters=HpDate%3a%2220261217_2300%22",
+      "originalDate": "20261217",
+      "fullStartDate": "202612172300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.TadamiLineTrain_DE-DE3355004954",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Internationaler+Tag+des+Geparden&form=hpcapt&filters=HpDate%3a%2220261203_2300%22",
       "originalDate": "20261203",
       "fullStartDate": "202612032300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.FicasBenghalensis_DE-DE0055546952",
-      "market": "de-DE",
-      "date": "2026-12-03",
-      "title": "In der Geschichte verwurzelt",
-      "description": "Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien",
-      "credit": "© Vincent Grafhorst/Minden Pictures",
-      "copyright": "Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien (© Vincent Grafhorst/Minden Pictures)",
-      "sourceUrl": "https://www.bing.com/search?q=Ranthambore-Nationalpark&form=hpcapt&filters=HpDate%3a%2220261202_2300%22",
-      "originalDate": "20261202",
-      "fullStartDate": "202612022300",
       "wallpaper": true
     }
   ]
