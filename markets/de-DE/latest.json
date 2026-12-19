@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-19T00:29:06.938Z",
+  "fetchedAt": "2026-12-19T23:52:14.857Z",
   "images": [
+    {
+      "id": "OHR.Hamnoy_DE-DE8041102588",
+      "market": "de-DE",
+      "date": "2026-12-20",
+      "title": "Leuchtende Polarnacht",
+      "description": "Nordlichter über Hamnøy in Norwegen",
+      "credit": "© Piotr Krzeslak/Shutterstock",
+      "copyright": "Nordlichter über Hamnøy in Norwegen (© Piotr Krzeslak/Shutterstock)",
+      "sourceUrl": "https://www.bing.com/search?q=Hamnoy%2c+Norwegen&form=hpcapt&filters=HpDate%3a%2220261219_2300%22",
+      "originalDate": "20261219",
+      "fullStartDate": "202612192300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.Ailuropoda_DE-DE7217319589",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Fischerbastei&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
       "originalDate": "20261205",
       "fullStartDate": "202612052300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.SanibelMangroves_DE-DE2071542938",
-      "market": "de-DE",
-      "date": "2026-12-05",
-      "title": "Leben am Wasser",
-      "description": "Bowman’s Beach Mangrovenkanal, Sanibel Island, Florida, USA",
-      "credit": "© Diana Robinson Photography/Getty Images",
-      "copyright": "Bowman’s Beach Mangrovenkanal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Bowmans+Beach+Mangrovenkanal%2c+Sanibel+Island%2c+Florida&form=hpcapt&filters=HpDate%3a%2220261204_2300%22",
-      "originalDate": "20261204",
-      "fullStartDate": "202612042300",
       "wallpaper": true
     }
   ]

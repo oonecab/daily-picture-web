@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "fr-FR",
-  "fetchedAt": "2026-12-19T00:29:06.961Z",
+  "fetchedAt": "2026-12-19T23:52:14.901Z",
   "images": [
+    {
+      "id": "OHR.Hamnoy_FR-FR3502044720",
+      "market": "fr-FR",
+      "date": "2026-12-20",
+      "title": "De quoi réchauffer les nuits polaires",
+      "description": "Aurores boréales au-dessus de Hamnøy, Norvège",
+      "credit": "© Piotr Krzeslak/Shutterstock",
+      "copyright": "Aurores boréales au-dessus de Hamnøy, Norvège (© Piotr Krzeslak/Shutterstock)",
+      "sourceUrl": "https://www.bing.com/search?q=Hamnoy+%C3%AEles+Lofoten+Norv%C3%A8ge&form=hpcapt&filters=HpDate%3a%2220261219_2300%22",
+      "originalDate": "20261219",
+      "fullStartDate": "202612192300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.Ailuropoda_FR-FR8477793367",
       "market": "fr-FR",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=bastion+des+p%C3%AAcheurs&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
       "originalDate": "20261205",
       "fullStartDate": "202612052300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.SanibelMangroves_FR-FR5951256915",
-      "market": "fr-FR",
-      "date": "2026-12-05",
-      "title": "Entre plage et mangrove",
-      "description": "Mangroves sur l’île de Sanibel, Floride, États-Unis",
-      "credit": "© Diana Robinson Photography/Getty Images",
-      "copyright": "Mangroves sur l’île de Sanibel, Floride, États-Unis (© Diana Robinson Photography/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=canal+dans+mangrove+bowman%27s+beach+sanibel&form=hpcapt&filters=HpDate%3a%2220261204_2300%22",
-      "originalDate": "20261204",
-      "fullStartDate": "202612042300",
       "wallpaper": true
     }
   ]
