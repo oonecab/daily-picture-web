@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "fr-FR",
-  "fetchedAt": "2026-12-18T00:34:08.596Z",
+  "fetchedAt": "2026-12-19T00:29:06.961Z",
   "images": [
+    {
+      "id": "OHR.Ailuropoda_FR-FR8477793367",
+      "market": "fr-FR",
+      "date": "2026-12-19",
+      "title": "Hiver en noir et blanc",
+      "description": "Deux pandas géants acrobates, Sichuan, Chine",
+      "credit": "© Juan Carlos Munoz/Minden",
+      "copyright": "Deux pandas géants acrobates, Sichuan, Chine (© Juan Carlos Munoz/Minden)",
+      "sourceUrl": "https://www.bing.com/search?q=panda+g%C3%A9ant&form=hpcapt&filters=HpDate%3a%2220261218_2300%22",
+      "originalDate": "20261218",
+      "fullStartDate": "202612182300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.PortoVenere_FR-FR2895931220",
       "market": "fr-FR",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=canal+dans+mangrove+bowman%27s+beach+sanibel&form=hpcapt&filters=HpDate%3a%2220261204_2300%22",
       "originalDate": "20261204",
       "fullStartDate": "202612042300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.CheetahLove_FR-FR2952592865",
-      "market": "fr-FR",
-      "date": "2026-12-04",
-      "title": "Un sprinter naturel",
-      "description": "Guéparde et son petit, Samburu, Kenya",
-      "credit": "© Andy Rouse/Nature Picture Library",
-      "copyright": "Guéparde et son petit, Samburu, Kenya (© Andy Rouse/Nature Picture Library)",
-      "sourceUrl": "https://www.bing.com/search?q=Journ%C3%A9e+internationale+du+gu%C3%A9pard&form=hpcapt&filters=HpDate%3a%2220261203_2300%22",
-      "originalDate": "20261203",
-      "fullStartDate": "202612032300",
       "wallpaper": true
     }
   ]

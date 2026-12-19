@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-12-18T00:34:08.328Z",
+  "fetchedAt": "2026-12-19T00:29:06.749Z",
   "images": [
+    {
+      "id": "OHR.Ailuropoda_ZH-CN5419382955",
+      "market": "zh-CN",
+      "date": "2026-12-19",
+      "title": "黑白相映的冬天",
+      "description": "两只正在爬树的大熊猫，四川省，中国",
+      "credit": "© Juan Carlos Munoz/Minden",
+      "copyright": "两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)",
+      "sourceUrl": "https://www.bing.com/search?q=%E5%A4%A7%E7%86%8A%E7%8C%AB&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261218",
+      "fullStartDate": "202612181600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.PortoVenere_ZH-CN2256584154",
       "market": "zh-CN",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E9%B2%8D%E6%9B%BC%E6%B5%B7%E6%BB%A9%E7%BA%A2%E6%A0%91%E6%9E%97%E8%BF%90%E6%B2%B3+%E8%90%A8%E5%B0%BC%E8%B4%9D%E5%B0%94%E5%B2%9B+%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%E5%B7%9E&form=hpcapt&mkt=zh-cn",
       "originalDate": "20261204",
       "fullStartDate": "202612041600",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.CheetahLove_ZH-CN3674247757",
-      "market": "zh-CN",
-      "date": "2026-12-04",
-      "title": "让野外的斑点身影长存",
-      "description": "雌猎豹与幼崽，桑布鲁地区，肯尼亚",
-      "credit": "© Andy Rouse/Nature Picture Library",
-      "copyright": "雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)",
-      "sourceUrl": "https://www.bing.com/search?q=%E5%9B%BD%E9%99%85%E7%8C%8E%E8%B1%B9%E6%97%A5&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261203",
-      "fullStartDate": "202612031600",
       "wallpaper": true
     }
   ]

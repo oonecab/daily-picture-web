@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-GB",
-  "fetchedAt": "2026-12-18T00:34:08.462Z",
+  "fetchedAt": "2026-12-19T00:29:06.889Z",
   "images": [
+    {
+      "id": "OHR.Ailuropoda_EN-GB1188226248",
+      "market": "en-GB",
+      "date": "2026-12-19",
+      "title": "A black and white winter",
+      "description": "Two giant pandas climbing a tree, Sichuan, China",
+      "credit": "© Juan Carlos Munoz/Minden",
+      "copyright": "Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)",
+      "sourceUrl": "https://www.bing.com/search?q=giant+pandas&form=hpcapt&filters=HpDate%3a%2220261219_0000%22",
+      "originalDate": "20261219",
+      "fullStartDate": "202612190000",
+      "wallpaper": true
+    },
     {
       "id": "OHR.PortoVenere_EN-GB4163386040",
       "market": "en-GB",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Bowmans+Beach+Mangrove+Canal+Sanibel+Island+Florida&form=hpcapt&filters=HpDate%3a%2220261205_0000%22",
       "originalDate": "20261205",
       "fullStartDate": "202612050000",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.CheetahLove_EN-GB3627847747",
-      "market": "en-GB",
-      "date": "2026-12-04",
-      "title": "A lasting spot in the wild",
-      "description": "Cheetah female and cub, Samburu, Kenya",
-      "credit": "© Andy Rouse/Nature Picture Library",
-      "copyright": "Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)",
-      "sourceUrl": "https://www.bing.com/search?q=international+cheetah+day&form=hpcapt&filters=HpDate%3a%2220261204_0000%22",
-      "originalDate": "20261204",
-      "fullStartDate": "202612040000",
       "wallpaper": true
     }
   ]
