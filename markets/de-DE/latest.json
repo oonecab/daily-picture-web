@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-19T23:52:14.857Z",
+  "fetchedAt": "2026-12-21T00:23:43.146Z",
   "images": [
+    {
+      "id": "OHR.KunmingSolstice_DE-DE8836702387",
+      "market": "de-DE",
+      "date": "2026-12-21",
+      "title": "Goldenes Licht in der längsten Nacht",
+      "description": "Die Siebzehn-Bogen-Brücke über den Kunming-See im Sommerpalast von Peking, China",
+      "credit": "© bingdian/Getty Images",
+      "copyright": "Die Siebzehn-Bogen-Brücke über den Kunming-See im Sommerpalast von Peking, China (© bingdian/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Wintersonnenwende&form=hpcapt&filters=HpDate%3a%2220261220_2300%22",
+      "originalDate": "20261220",
+      "fullStartDate": "202612202300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.Hamnoy_DE-DE8041102588",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Moraine+Lake+im+Banff-Nationalpark&form=hpcapt&filters=HpDate%3a%2220261206_2300%22",
       "originalDate": "20261206",
       "fullStartDate": "202612062300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.BlueDanube_DE-DE4416388051",
-      "market": "de-DE",
-      "date": "2026-12-06",
-      "title": "Ein Panorama wie aus dem Bilderbuch",
-      "description": "Die Fischerbastei mit Blick auf die Donau, Budapest, Ungarn",
-      "credit": "© ZoltanGabor/Getty Images",
-      "copyright": "Die Fischerbastei mit Blick auf die Donau, Budapest, Ungarn (© ZoltanGabor/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Fischerbastei&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
-      "originalDate": "20261205",
-      "fullStartDate": "202612052300",
       "wallpaper": true
     }
   ]

@@ -1,8 +1,34 @@
 {
   "schemaVersion": 1,
   "market": "en-GB",
-  "fetchedAt": "2026-12-19T23:52:14.763Z",
+  "fetchedAt": "2026-12-21T00:23:43.079Z",
   "images": [
+    {
+      "id": "OHR.KunmingSolstice_EN-GB2331509568",
+      "market": "en-GB",
+      "date": "2026-12-21",
+      "title": "Golden light on the longest night",
+      "description": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China",
+      "credit": "© bingdian/Getty Images",
+      "copyright": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate%3a%2220261221_0000%22",
+      "originalDate": "20261221",
+      "fullStartDate": "202612210000",
+      "wallpaper": true
+    },
+    {
+      "id": "OHR.Hamnoy_EN-GB4018996810",
+      "market": "en-GB",
+      "date": "2026-12-20",
+      "title": "Warming up the polar night",
+      "description": "Aurora borealis over Hamnøy in Norway",
+      "credit": "© Piotr Krzeslak/Shutterstock",
+      "copyright": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)",
+      "sourceUrl": "https://www.bing.com/search?q=Hamnoy+Norway&form=hpcapt&filters=HpDate%3a%2220261220_0000%22",
+      "originalDate": "20261220",
+      "fullStartDate": "202612200000",
+      "wallpaper": true
+    },
     {
       "id": "OHR.Ailuropoda_EN-GB1188226248",
       "market": "en-GB",
@@ -170,32 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Moraine+Lake+Banff+National+Park&form=hpcapt&filters=HpDate%3a%2220261207_0000%22",
       "originalDate": "20261207",
       "fullStartDate": "202612070000",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.BlueDanube_EN-GB6153173745",
-      "market": "en-GB",
-      "date": "2026-12-06",
-      "title": "Storybook panorama",
-      "description": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary",
-      "credit": "© ZoltanGabor/Getty Images",
-      "copyright": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261206_0000%22",
-      "originalDate": "20261206",
-      "fullStartDate": "202612060000",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.SanibelMangroves_EN-GB6051247615",
-      "market": "en-GB",
-      "date": "2026-12-05",
-      "title": "Life along the water's edge",
-      "description": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida, USA",
-      "credit": "© Diana Robinson Photography/Getty Images",
-      "copyright": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Bowmans+Beach+Mangrove+Canal+Sanibel+Island+Florida&form=hpcapt&filters=HpDate%3a%2220261205_0000%22",
-      "originalDate": "20261205",
-      "fullStartDate": "202612050000",
       "wallpaper": true
     }
   ]

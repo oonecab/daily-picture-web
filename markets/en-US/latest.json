@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-US",
-  "fetchedAt": "2026-12-19T23:52:14.716Z",
+  "fetchedAt": "2026-12-21T00:23:43.047Z",
   "images": [
+    {
+      "id": "OHR.Hamnoy_EN-US3177203529",
+      "market": "en-US",
+      "date": "2026-12-20",
+      "title": "Warming up the polar night",
+      "description": "Aurora borealis over Hamnøy in Norway",
+      "credit": "© Piotr Krzeslak/Shutterstock",
+      "copyright": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)",
+      "sourceUrl": "https://www.bing.com/search?q=Hamnoy+Norway&form=hpcapt&filters=HpDate%3a%2220261220_0800%22",
+      "originalDate": "20261220",
+      "fullStartDate": "202612200800",
+      "wallpaper": true
+    },
     {
       "id": "OHR.Ailuropoda_EN-US5507875214",
       "market": "en-US",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261206_0800%22",
       "originalDate": "20261206",
       "fullStartDate": "202612060800",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.SanibelMangroves_EN-US7417090778",
-      "market": "en-US",
-      "date": "2026-12-05",
-      "title": "Life along the water's edge",
-      "description": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida",
-      "credit": "© Diana Robinson Photography/Getty Images",
-      "copyright": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Bowmans+Beach+Mangrove+Canal+Sanibel+Island+Florida&form=hpcapt&filters=HpDate%3a%2220261205_0800%22",
-      "originalDate": "20261205",
-      "fullStartDate": "202612050800",
       "wallpaper": true
     }
   ]
