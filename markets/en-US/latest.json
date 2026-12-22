@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-US",
-  "fetchedAt": "2026-12-21T00:23:43.047Z",
+  "fetchedAt": "2026-12-22T02:40:41.305Z",
   "images": [
+    {
+      "id": "OHR.KunmingSolstice_EN-US5747347508",
+      "market": "en-US",
+      "date": "2026-12-21",
+      "title": "Golden light on the longest night",
+      "description": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China",
+      "credit": "© bingdian/Getty Images",
+      "copyright": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate%3a%2220261221_0800%22",
+      "originalDate": "20261221",
+      "fullStartDate": "202612210800",
+      "wallpaper": true
+    },
     {
       "id": "OHR.Hamnoy_EN-US3177203529",
       "market": "en-US",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Pearl+Harbor+Day&form=hpcapt&filters=HpDate%3a%2220261207_0800%22",
       "originalDate": "20261207",
       "fullStartDate": "202612070800",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.BlueDanube_EN-US7561156212",
-      "market": "en-US",
-      "date": "2026-12-06",
-      "title": "Storybook panorama",
-      "description": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary",
-      "credit": "© ZoltanGabor/Getty Images",
-      "copyright": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261206_0800%22",
-      "originalDate": "20261206",
-      "fullStartDate": "202612060800",
       "wallpaper": true
     }
   ]

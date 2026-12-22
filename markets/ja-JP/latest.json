@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "ja-JP",
-  "fetchedAt": "2026-12-21T00:23:43.113Z",
+  "fetchedAt": "2026-12-22T02:40:41.367Z",
   "images": [
+    {
+      "id": "OHR.HolidayNeddick_JA-JP6725330333",
+      "market": "ja-JP",
+      "date": "2026-12-22",
+      "title": "灯台を彩るクリスマスの光",
+      "description": ": クリスマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ",
+      "credit": "© DenisTangneyJr/Getty Images",
+      "copyright": ": クリスマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ (© DenisTangneyJr/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E3%83%8A%E3%83%96%E3%83%AB%E7%81%AF%E5%8F%B0+%E3%83%A1%E3%82%A4%E3%83%B3%E5%B7%9E&form=hpcapt&filters=HpDate%3a%2220261221_1500%22",
+      "originalDate": "20261221",
+      "fullStartDate": "202612211500",
+      "wallpaper": true
+    },
     {
       "id": "OHR.KunmingSolstice_JA-JP6531087765",
       "market": "ja-JP",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E3%83%AC%E3%83%B4%E3%82%A3+%E3%83%A9%E3%83%83%E3%83%97%E3%83%A9%E3%83%B3%E3%83%89+%E3%82%AA%E3%83%BC%E3%83%AD%E3%83%A9&form=hpcapt&filters=HpDate%3a%2220261207_1500%22",
       "originalDate": "20261207",
       "fullStartDate": "202612071500",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.BNPsunrise_JA-JP1250916799",
-      "market": "ja-JP",
-      "date": "2026-12-07",
-      "title": "バンフが誇る絶景",
-      "description": "モレーン湖、バンフ国立公園、カナダ",
-      "credit": "© sara_winter/Getty Images",
-      "copyright": "モレーン湖、バンフ国立公園、カナダ (© sara_winter/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E3%83%A2%E3%83%AC%E3%83%BC%E3%83%B3%E6%B9%96+%E3%83%90%E3%83%B3%E3%83%95%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92&form=hpcapt&filters=HpDate%3a%2220261206_1500%22",
-      "originalDate": "20261206",
-      "fullStartDate": "202612061500",
       "wallpaper": true
     }
   ]

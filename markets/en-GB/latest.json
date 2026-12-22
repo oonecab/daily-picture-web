@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-GB",
-  "fetchedAt": "2026-12-21T00:23:43.079Z",
+  "fetchedAt": "2026-12-22T02:40:41.337Z",
   "images": [
+    {
+      "id": "OHR.HolidayNeddick_EN-GB3925885170",
+      "market": "en-GB",
+      "date": "2026-12-22",
+      "title": "A nub of festive magic",
+      "description": "Festive lights on Cape Neddick Light in York, Maine, USA",
+      "credit": "© DenisTangneyJr/Getty Images",
+      "copyright": "Festive lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate%3a%2220261222_0000%22",
+      "originalDate": "20261222",
+      "fullStartDate": "202612220000",
+      "wallpaper": true
+    },
     {
       "id": "OHR.KunmingSolstice_EN-GB2331509568",
       "market": "en-GB",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Finnish+Lapland&form=hpcapt&filters=HpDate%3a%2220261208_0000%22",
       "originalDate": "20261208",
       "fullStartDate": "202612080000",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.BNPsunrise_EN-GB4709270627",
-      "market": "en-GB",
-      "date": "2026-12-07",
-      "title": "Beauty in Banff",
-      "description": "Moraine Lake, Banff National Park, Canada",
-      "credit": "© sara_winter/Getty Images",
-      "copyright": "Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Moraine+Lake+Banff+National+Park&form=hpcapt&filters=HpDate%3a%2220261207_0000%22",
-      "originalDate": "20261207",
-      "fullStartDate": "202612070000",
       "wallpaper": true
     }
   ]

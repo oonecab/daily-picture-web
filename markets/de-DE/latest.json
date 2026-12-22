@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-21T00:23:43.146Z",
+  "fetchedAt": "2026-12-22T02:40:41.400Z",
   "images": [
+    {
+      "id": "OHR.HolidayNeddick_DE-DE9346584589",
+      "market": "de-DE",
+      "date": "2026-12-22",
+      "title": "Licht im Dunkel",
+      "description": "Weihnachtsbeleuchtung am Leuchtturm von Cape Neddick in York, Maine, USA",
+      "credit": "© DenisTangneyJr/Getty Images",
+      "copyright": "Weihnachtsbeleuchtung am Leuchtturm von Cape Neddick in York, Maine, USA (© DenisTangneyJr/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Nubble+Leuchtturm+Maine&form=hpcapt&filters=HpDate%3a%2220261221_2300%22",
+      "originalDate": "20261221",
+      "fullStartDate": "202612212300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.KunmingSolstice_DE-DE8836702387",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Nordlichter&form=hpcapt&filters=HpDate%3a%2220261207_2300%22",
       "originalDate": "20261207",
       "fullStartDate": "202612072300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.BNPsunrise_DE-DE5003533892",
-      "market": "de-DE",
-      "date": "2026-12-07",
-      "title": "Strahlende Schönheit",
-      "description": "Moraine Lake, Banff-Nationalpark, Kanada",
-      "credit": "© sara_winter/Getty Images",
-      "copyright": "Moraine Lake, Banff-Nationalpark, Kanada (© sara_winter/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Moraine+Lake+im+Banff-Nationalpark&form=hpcapt&filters=HpDate%3a%2220261206_2300%22",
-      "originalDate": "20261206",
-      "fullStartDate": "202612062300",
       "wallpaper": true
     }
   ]

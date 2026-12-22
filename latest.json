@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-12-21T00:23:42.937Z",
+  "fetchedAt": "2026-12-22T02:40:41.201Z",
   "images": [
+    {
+      "id": "OHR.KunmingSolstice_ZH-CN2654615633",
+      "market": "zh-CN",
+      "date": "2026-12-22",
+      "title": "最长之夜的金色光芒",
+      "description": "七孔桥，昆明湖，颐和园，北京，中国",
+      "credit": "© bingdian/Getty Images",
+      "copyright": "七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E5%86%AC%E8%87%B3&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261221",
+      "fullStartDate": "202612211600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.BNPsunrise_ZH-CN2905271043",
       "market": "zh-CN",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E6%A0%91&form=hpcapt&mkt=zh-cn",
       "originalDate": "20261207",
       "fullStartDate": "202612071600",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.DaxueY26_ZH-CN4028726564",
-      "market": "zh-CN",
-      "date": "2026-12-07",
-      "title": "冬日的静谧雪境",
-      "description": "喀纳斯冬日雪景，新疆，中国",
-      "credit": "© HuanPhoto/Shutterstock",
-      "copyright": "喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)",
-      "sourceUrl": "https://www.bing.com/search?q=%E5%A4%A7%E9%9B%AA%E8%8A%82%E6%B0%94&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261206",
-      "fullStartDate": "202612061600",
       "wallpaper": true
     }
   ]

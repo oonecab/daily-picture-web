@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "fr-FR",
-  "fetchedAt": "2026-12-21T00:23:43.182Z",
+  "fetchedAt": "2026-12-22T02:40:41.431Z",
   "images": [
+    {
+      "id": "OHR.HolidayNeddick_FR-FR2982974277",
+      "market": "fr-FR",
+      "date": "2026-12-22",
+      "title": "Cap sur la lumière",
+      "description": "Phare de Cape Neddick illuminé, York, Maine, États-Unis",
+      "credit": "© DenisTangneyJr/Getty Images",
+      "copyright": "Phare de Cape Neddick illuminé, York, Maine, États-Unis (© DenisTangneyJr/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Phare+de+Cape+Neddick+Maine&form=hpcapt&filters=HpDate%3a%2220261221_2300%22",
+      "originalDate": "20261221",
+      "fullStartDate": "202612212300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.KunmingSolstice_FR-FR8827147750",
       "market": "fr-FR",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=aurore+polaire&form=hpcapt&filters=HpDate%3a%2220261207_2300%22",
       "originalDate": "20261207",
       "fullStartDate": "202612072300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.BNPsunrise_FR-FR6648118172",
-      "market": "fr-FR",
-      "date": "2026-12-07",
-      "title": "Reflet de la beauté",
-      "description": "Lac Moraine, Parc national de Banff, Canada",
-      "credit": "© sara_winter/Getty Images",
-      "copyright": "Lac Moraine, Parc national de Banff, Canada (© sara_winter/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Lac+Moraine+Parc+national+de+Banff&form=hpcapt&filters=HpDate%3a%2220261206_2300%22",
-      "originalDate": "20261206",
-      "fullStartDate": "202612062300",
       "wallpaper": true
     }
   ]
