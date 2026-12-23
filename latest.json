@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-12-22T02:40:41.201Z",
+  "fetchedAt": "2026-12-23T01:23:27.044Z",
   "images": [
+    {
+      "id": "OHR.EdinburghHoliday_ZH-CN6209444620",
+      "market": "zh-CN",
+      "date": "2026-12-23",
+      "title": "披上璀璨灯饰",
+      "description": "穹顶餐厅，爱丁堡，苏格兰",
+      "credit": "© Chris Mitchell Photography/Getty Images",
+      "copyright": "穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E7%A9%B9%E9%A1%B6+%E7%88%B1%E4%B8%81%E5%A0%A1+%E5%9C%A3%E8%AF%9E%E8%8A%82&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261222",
+      "fullStartDate": "202612221600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.KunmingSolstice_ZH-CN2654615633",
       "market": "zh-CN",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E9%98%BF%E6%B3%A2%E7%BD%97%E7%A5%9E%E5%BA%99+%E5%AE%89%E5%A1%94%E5%88%A9%E4%BA%9A&form=hpcapt&mkt=zh-cn",
       "originalDate": "20261208",
       "fullStartDate": "202612081600",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.LaplandTree_ZH-CN4766952241",
-      "market": "zh-CN",
-      "date": "2026-12-08",
-      "title": "北极光之舞",
-      "description": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰",
-      "credit": "© Roberto Moiola/Getty Images",
-      "copyright": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E6%A0%91&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261207",
-      "fullStartDate": "202612071600",
       "wallpaper": true
     }
   ]

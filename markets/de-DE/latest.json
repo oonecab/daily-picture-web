@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-22T02:40:41.400Z",
+  "fetchedAt": "2026-12-23T01:23:27.169Z",
   "images": [
+    {
+      "id": "OHR.EdinburghHoliday_DE-DE0359548156",
+      "market": "de-DE",
+      "date": "2026-12-23",
+      "title": "In Licht gehüllt",
+      "description": "Das Restaurant „The Dome“ in Edinburgh, Schottland",
+      "credit": "© Chris Mitchell Photography/Getty Images",
+      "copyright": "Das Restaurant „The Dome“ in Edinburgh, Schottland (© Chris Mitchell Photography/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=The+Dome+Restaurant+in+Edinburgh+zu+Weihnachten&form=hpcapt&filters=HpDate%3a%2220261222_2300%22",
+      "originalDate": "20261222",
+      "fullStartDate": "202612222300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.HolidayNeddick_DE-DE9346584589",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Apollon-Tempel+Antalya&form=hpcapt&filters=HpDate%3a%2220261208_2300%22",
       "originalDate": "20261208",
       "fullStartDate": "202612082300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.LaplandTree_DE-DE5492760380",
-      "market": "de-DE",
-      "date": "2026-12-08",
-      "title": "Tanz der Nordlichter",
-      "description": "Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland",
-      "credit": "© Roberto Moiola/Getty Images",
-      "copyright": "Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland (© Roberto Moiola/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Nordlichter&form=hpcapt&filters=HpDate%3a%2220261207_2300%22",
-      "originalDate": "20261207",
-      "fullStartDate": "202612072300",
       "wallpaper": true
     }
   ]

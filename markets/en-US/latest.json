@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-US",
-  "fetchedAt": "2026-12-22T02:40:41.305Z",
+  "fetchedAt": "2026-12-23T01:23:27.112Z",
   "images": [
+    {
+      "id": "OHR.HolidayNeddick_EN-US2663088849",
+      "market": "en-US",
+      "date": "2026-12-22",
+      "title": "A nub of holiday magic",
+      "description": "Holiday lights on Cape Neddick Light in York, Maine",
+      "credit": "© DenisTangneyJr/Getty Images",
+      "copyright": "Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate%3a%2220261222_0800%22",
+      "originalDate": "20261222",
+      "fullStartDate": "202612220800",
+      "wallpaper": true
+    },
     {
       "id": "OHR.KunmingSolstice_EN-US5747347508",
       "market": "en-US",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Lapland+Finland&form=hpcapt&filters=HpDate%3a%2220261208_0800%22",
       "originalDate": "20261208",
       "fullStartDate": "202612080800",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.PearlHarborFlag_EN-US7679981157",
-      "market": "en-US",
-      "date": "2026-12-07",
-      "title": "A day of infamy",
-      "description": "American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii",
-      "credit": "© Michael Warwick/Shutterstock",
-      "copyright": "American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)",
-      "sourceUrl": "https://www.bing.com/search?q=Pearl+Harbor+Day&form=hpcapt&filters=HpDate%3a%2220261207_0800%22",
-      "originalDate": "20261207",
-      "fullStartDate": "202612070800",
       "wallpaper": true
     }
   ]

@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-GB",
-  "fetchedAt": "2026-12-22T02:40:41.337Z",
+  "fetchedAt": "2026-12-23T01:23:27.132Z",
   "images": [
+    {
+      "id": "OHR.EdinburghHoliday_EN-GB3777281512",
+      "market": "en-GB",
+      "date": "2026-12-23",
+      "title": "Wrapped in lights",
+      "description": "The Dome restaurant in Edinburgh, Scotland",
+      "credit": "© Chris Mitchell Photography/Getty Images",
+      "copyright": "The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=the+dome+edinburgh+christmas&form=hpcapt&filters=HpDate%3a%2220261223_0000%22",
+      "originalDate": "20261223",
+      "fullStartDate": "202612230000",
+      "wallpaper": true
+    },
     {
       "id": "OHR.HolidayNeddick_EN-GB3925885170",
       "market": "en-GB",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Temple+of+Apollo+Antalya&form=hpcapt&filters=HpDate%3a%2220261209_0000%22",
       "originalDate": "20261209",
       "fullStartDate": "202612090000",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.LaplandTree_EN-GB5104604888",
-      "market": "en-GB",
-      "date": "2026-12-08",
-      "title": "Dance of the Northern Lights",
-      "description": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland",
-      "credit": "© Roberto Moiola/Getty Images",
-      "copyright": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Finnish+Lapland&form=hpcapt&filters=HpDate%3a%2220261208_0000%22",
-      "originalDate": "20261208",
-      "fullStartDate": "202612080000",
       "wallpaper": true
     }
   ]

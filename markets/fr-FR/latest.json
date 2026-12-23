@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "fr-FR",
-  "fetchedAt": "2026-12-22T02:40:41.431Z",
+  "fetchedAt": "2026-12-23T01:23:27.188Z",
   "images": [
+    {
+      "id": "OHR.EdinburghHoliday_FR-FR6918707150",
+      "market": "fr-FR",
+      "date": "2026-12-23",
+      "title": "Enveloppé de lumières",
+      "description": "Restaurant The Dome à Édimbourg, Écosse",
+      "credit": "© Chris Mitchell Photography/Getty Images",
+      "copyright": "Restaurant The Dome à Édimbourg, Écosse (© Chris Mitchell Photography/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=the+dome+%C3%A9dinbourg+no%C3%ABl&form=hpcapt&filters=HpDate%3a%2220261222_2300%22",
+      "originalDate": "20261222",
+      "fullStartDate": "202612222300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.HolidayNeddick_FR-FR2982974277",
       "market": "fr-FR",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Temple+d%27Apollon+Antalya&form=hpcapt&filters=HpDate%3a%2220261208_2300%22",
       "originalDate": "20261208",
       "fullStartDate": "202612082300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.LaplandTree_FR-FR7446657806",
-      "market": "fr-FR",
-      "date": "2026-12-08",
-      "title": "Danse des aurores boréales",
-      "description": "Forêt sous les aurores boréales, Levi, Laponie, Finlande",
-      "credit": "© Roberto Moiola/Getty Images",
-      "copyright": "Forêt sous les aurores boréales, Levi, Laponie, Finlande  (© Roberto Moiola/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=aurore+polaire&form=hpcapt&filters=HpDate%3a%2220261207_2300%22",
-      "originalDate": "20261207",
-      "fullStartDate": "202612072300",
       "wallpaper": true
     }
   ]
