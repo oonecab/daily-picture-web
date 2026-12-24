@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-23T01:23:27.169Z",
+  "fetchedAt": "2026-12-24T01:28:03.079Z",
   "images": [
+    {
+      "id": "OHR.SantaStockings_DE-DE3974923242",
+      "market": "de-DE",
+      "date": "2026-12-24",
+      "title": "Stille Nacht",
+      "description": "Schneekugeln auf einem Weihnachtsmarkt in Salzburg, Österreich",
+      "credit": "© George Pachantouris/Getty Images",
+      "copyright": "Schneekugeln auf einem Weihnachtsmarkt in Salzburg, Österreich (© George Pachantouris/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Heiliger+Abend&form=hpcapt&filters=HpDate%3a%2220261223_2300%22",
+      "originalDate": "20261223",
+      "fullStartDate": "202612232300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.EdinburghHoliday_DE-DE0359548156",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Damhirsch&form=hpcapt&filters=HpDate%3a%2220261209_2300%22",
       "originalDate": "20261209",
       "fullStartDate": "202612092300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.TempleApollo_DE-DE5931597426",
-      "market": "de-DE",
-      "date": "2026-12-09",
-      "title": "Im Glanz der Geschichte",
-      "description": "Apollon-Tempel in Side, Antalya, Türkei",
-      "credit": "© ozgurdonmaz/Getty Images",
-      "copyright": "Apollon-Tempel in Side, Antalya, Türkei (© ozgurdonmaz/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Apollon-Tempel+Antalya&form=hpcapt&filters=HpDate%3a%2220261208_2300%22",
-      "originalDate": "20261208",
-      "fullStartDate": "202612082300",
       "wallpaper": true
     }
   ]
