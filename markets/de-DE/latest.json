@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-24T01:28:03.079Z",
+  "fetchedAt": "2026-12-25T01:19:40.758Z",
   "images": [
+    {
+      "id": "OHR.LittleReindeer_DE-DE9024883201",
+      "market": "de-DE",
+      "date": "2026-12-25",
+      "title": "Frohe Feiertage!",
+      "description": "Rentiere im Winter, Lappland, Finnland",
+      "credit": "© Oliver Borchert/Shutterstock",
+      "copyright": "Rentiere im Winter, Lappland, Finnland (© Oliver Borchert/Shutterstock)",
+      "sourceUrl": "https://www.bing.com/search?q=Weihnachtstag&form=hpcapt&filters=HpDate%3a%2220261224_2300%22",
+      "originalDate": "20261224",
+      "fullStartDate": "202612242300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.SantaStockings_DE-DE3974923242",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Internationaler+Tag+der+Berge&form=hpcapt&filters=HpDate%3a%2220261210_2300%22",
       "originalDate": "20261210",
       "fullStartDate": "202612102300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.CheshireDeer_DE-DE7311699329",
-      "market": "de-DE",
-      "date": "2026-12-10",
-      "title": "Ein Hauch von Wildnis",
-      "description": "Damhirsch im Morgengrauen, Cheshire, England",
-      "credit": "© Ben Hall/Nature Picture Library",
-      "copyright": "Damhirsch im Morgengrauen, Cheshire, England (© Ben Hall/Nature Picture Library)",
-      "sourceUrl": "https://www.bing.com/search?q=Damhirsch&form=hpcapt&filters=HpDate%3a%2220261209_2300%22",
-      "originalDate": "20261209",
-      "fullStartDate": "202612092300",
       "wallpaper": true
     }
   ]

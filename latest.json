@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-12-24T01:28:02.748Z",
+  "fetchedAt": "2026-12-25T01:19:40.584Z",
   "images": [
+    {
+      "id": "OHR.LittleReindeer_ZH-CN2132257653",
+      "market": "zh-CN",
+      "date": "2026-12-25",
+      "title": "节日快乐！",
+      "description": "冬日里的驯鹿，拉普兰大区，芬兰",
+      "credit": "© Oliver Borchert/Shutterstock",
+      "copyright": "冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)",
+      "sourceUrl": "https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E8%8A%82&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261224",
+      "fullStartDate": "202612241600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.SantaStockings_ZH-CN9883648008",
       "market": "zh-CN",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E5%9B%BD%E9%99%85%E5%B1%B1%E5%B2%B3%E6%97%A5&form=hpcapt&mkt=zh-cn",
       "originalDate": "20261210",
       "fullStartDate": "202612101600",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.CheshireDeer_ZH-CN4262413621",
-      "market": "zh-CN",
-      "date": "2026-12-10",
-      "title": "荒野的呼吸",
-      "description": "黎明时分的黇鹿，柴郡，英格兰",
-      "credit": "© Ben Hall/Nature Picture Library",
-      "copyright": "黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)",
-      "sourceUrl": "https://www.bing.com/search?q=%E9%BB%87%E9%B9%BF&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261209",
-      "fullStartDate": "202612091600",
       "wallpaper": true
     }
   ]

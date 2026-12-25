@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-US",
-  "fetchedAt": "2026-12-24T01:28:02.895Z",
+  "fetchedAt": "2026-12-25T01:19:40.670Z",
   "images": [
+    {
+      "id": "OHR.SantaStockings_EN-US6378140542",
+      "market": "en-US",
+      "date": "2026-12-24",
+      "title": "'Twas the night before Christmas",
+      "description": "Snow globes at a Christmas market in Salzburg, Austria",
+      "credit": "© George Pachantouris/Getty Images",
+      "copyright": "Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Christmas+Eve&form=hpcapt&filters=HpDate%3a%2220261224_0800%22",
+      "originalDate": "20261224",
+      "fullStartDate": "202612240800",
+      "wallpaper": true
+    },
     {
       "id": "OHR.EdinburghHoliday_EN-US6050853867",
       "market": "en-US",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=fallow+deer&form=hpcapt&filters=HpDate%3a%2220261210_0800%22",
       "originalDate": "20261210",
       "fullStartDate": "202612100800",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.TempleApollo_EN-US8056177686",
-      "market": "en-US",
-      "date": "2026-12-09",
-      "title": "The golden glow of history",
-      "description": "Temple of Apollo in Side, Antalya, Türkiye",
-      "credit": "© ozgurdonmaz/Getty Images",
-      "copyright": "Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Temple+of+Apollo+Antalya&form=hpcapt&filters=HpDate%3a%2220261209_0800%22",
-      "originalDate": "20261209",
-      "fullStartDate": "202612090800",
       "wallpaper": true
     }
   ]
