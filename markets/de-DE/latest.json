@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-25T01:19:40.758Z",
+  "fetchedAt": "2026-12-26T01:10:40.184Z",
   "images": [
+    {
+      "id": "OHR.DerbyshireSnow_DE-DE0035073771",
+      "market": "de-DE",
+      "date": "2026-12-26",
+      "title": "Frische Winterluft",
+      "description": "Peak-District-Nationalpark, Derbyshire, England",
+      "credit": "© Pete Rowbottom/Getty Images",
+      "copyright": "Peak-District-Nationalpark, Derbyshire, England (© Pete Rowbottom/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Zweiter+Weihnachtsfeiertag&form=hpcapt&filters=HpDate%3a%2220261225_2300%22",
+      "originalDate": "20261225",
+      "fullStartDate": "202612252300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.LittleReindeer_DE-DE9024883201",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Weihnachtsstern+Pflanze&form=hpcapt&filters=HpDate%3a%2220261211_2300%22",
       "originalDate": "20261211",
       "fullStartDate": "202612112300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.ChoptaTrek_DE-DE6079611070",
-      "market": "de-DE",
-      "date": "2026-12-11",
-      "title": "Giganten der Natur",
-      "description": "Panoramablick auf die Gipfel des Himalaya von Chopta, Uttarakhand, Indien",
-      "credit": "© Anand Purohit/Getty Images",
-      "copyright": "Panoramablick auf die Gipfel des Himalaya von Chopta, Uttarakhand, Indien (© Anand Purohit/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Internationaler+Tag+der+Berge&form=hpcapt&filters=HpDate%3a%2220261210_2300%22",
-      "originalDate": "20261210",
-      "fullStartDate": "202612102300",
       "wallpaper": true
     }
   ]

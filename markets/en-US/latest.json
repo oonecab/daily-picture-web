@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-US",
-  "fetchedAt": "2026-12-25T01:19:40.670Z",
+  "fetchedAt": "2026-12-26T01:10:40.044Z",
   "images": [
+    {
+      "id": "OHR.LittleReindeer_EN-US1060802126",
+      "market": "en-US",
+      "date": "2026-12-25",
+      "title": "Happy holidays!",
+      "description": "Reindeer in winter, Lapland, Finland",
+      "credit": "© Oliver Borchert/Shutterstock",
+      "copyright": "Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)",
+      "sourceUrl": "https://www.bing.com/search?q=Christmas+Day&form=hpcapt&filters=HpDate%3a%2220261225_0800%22",
+      "originalDate": "20261225",
+      "fullStartDate": "202612250800",
+      "wallpaper": true
+    },
     {
       "id": "OHR.SantaStockings_EN-US6378140542",
       "market": "en-US",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=international+mountain+day&form=hpcapt&filters=HpDate%3a%2220261211_0800%22",
       "originalDate": "20261211",
       "fullStartDate": "202612110800",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.CheshireDeer_EN-US3821670690",
-      "market": "en-US",
-      "date": "2026-12-10",
-      "title": "Breath of the wild",
-      "description": "Fallow deer at dawn, Cheshire, England",
-      "credit": "© Ben Hall/Nature Picture Library",
-      "copyright": "Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)",
-      "sourceUrl": "https://www.bing.com/search?q=fallow+deer&form=hpcapt&filters=HpDate%3a%2220261210_0800%22",
-      "originalDate": "20261210",
-      "fullStartDate": "202612100800",
       "wallpaper": true
     }
   ]
