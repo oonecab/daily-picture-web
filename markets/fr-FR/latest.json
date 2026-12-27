@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "fr-FR",
-  "fetchedAt": "2026-12-26T01:10:40.227Z",
+  "fetchedAt": "2026-12-27T00:46:50.881Z",
   "images": [
+    {
+      "id": "OHR.GreenlandAurora_FR-FR9806698129",
+      "market": "fr-FR",
+      "date": "2026-12-27",
+      "title": "Là où naissent les icebergs",
+      "description": "Aurore boréale au-dessus d'Ilulissat, Groenland",
+      "credit": "© nevereverro/Getty Images",
+      "copyright": "Aurore boréale au-dessus d'Ilulissat, Groenland (© nevereverro/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Ilulissat&form=hpcapt&filters=HpDate%3a%2220261226_2300%22",
+      "originalDate": "20261226",
+      "fullStartDate": "202612262300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.DerbyshireSnow_FR-FR9458472631",
       "market": "fr-FR",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=cheval+islandais&form=hpcapt&filters=HpDate%3a%2220261212_2300%22",
       "originalDate": "20261212",
       "fullStartDate": "202612122300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.PoinsettiaSparkle_FR-FR3663926591",
-      "market": "fr-FR",
-      "date": "2026-12-12",
-      "title": "L’incontournable des fêtes de fin d'année",
-      "description": "Poinsettia, l’étoile de Noël",
-      "credit": "© egiadone/Getty Images",
-      "copyright": "Poinsettia, l’étoile de Noël (© egiadone/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Poinsettia&form=hpcapt&filters=HpDate%3a%2220261211_2300%22",
-      "originalDate": "20261211",
-      "fullStartDate": "202612112300",
       "wallpaper": true
     }
   ]

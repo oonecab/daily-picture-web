@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "ja-JP",
-  "fetchedAt": "2026-12-26T01:10:40.137Z",
+  "fetchedAt": "2026-12-27T00:46:50.816Z",
   "images": [
+    {
+      "id": "OHR.GreenlandAurora_JA-JP2581286981",
+      "market": "ja-JP",
+      "date": "2026-12-27",
+      "title": "巨大な氷山が生まれる場所",
+      "description": "イルリサット上空に広がるオーロラ、グリーンランド",
+      "credit": "© nevereverro/Getty Images",
+      "copyright": "イルリサット上空に広がるオーロラ、グリーンランド (© nevereverro/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E3%82%A4%E3%83%AB%E3%83%AA%E3%82%B5%E3%83%83%E3%83%88&form=hpcapt&filters=HpDate%3a%2220261226_1500%22",
+      "originalDate": "20261226",
+      "fullStartDate": "202612261500",
+      "wallpaper": true
+    },
     {
       "id": "OHR.DerbyshireSnow_JA-JP2281790754",
       "market": "ja-JP",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E3%82%A2%E3%82%A4%E3%82%B9%E3%83%A9%E3%83%B3%E3%83%89%E3%83%9B%E3%83%BC%E3%82%B9&form=hpcapt&filters=HpDate%3a%2220261212_1500%22",
       "originalDate": "20261212",
       "fullStartDate": "202612121500",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.PoinsettiaSparkle_JA-JP4741328257",
-      "market": "ja-JP",
-      "date": "2026-12-12",
-      "title": "クリスマスの人気者",
-      "description": "ポインセチア",
-      "credit": "© egiadone/Getty Images",
-      "copyright": "ポインセチア (© egiadone/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E3%83%9D%E3%82%A4%E3%83%B3%E3%82%BB%E3%83%81%E3%82%A2&form=hpcapt&filters=HpDate%3a%2220261211_1500%22",
-      "originalDate": "20261211",
-      "fullStartDate": "202612111500",
       "wallpaper": true
     }
   ]

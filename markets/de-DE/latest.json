@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-26T01:10:40.184Z",
+  "fetchedAt": "2026-12-27T00:46:50.848Z",
   "images": [
+    {
+      "id": "OHR.GreenlandAurora_DE-DE0739311576",
+      "market": "de-DE",
+      "date": "2026-12-27",
+      "title": "Wo Eisberge entstehen",
+      "description": "Nordlicht über Ilulissat, Grönland",
+      "credit": "© nevereverro/Getty Images",
+      "copyright": "Nordlicht über Ilulissat, Grönland (© nevereverro/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Ilulissat&form=hpcapt&filters=HpDate%3a%2220261226_2300%22",
+      "originalDate": "20261226",
+      "fullStartDate": "202612262300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.DerbyshireSnow_DE-DE0035073771",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Islandpferde&form=hpcapt&filters=HpDate%3a%2220261212_2300%22",
       "originalDate": "20261212",
       "fullStartDate": "202612122300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.PoinsettiaSparkle_DE-DE6577030314",
-      "market": "de-DE",
-      "date": "2026-12-12",
-      "title": "Klassiker der Weihnachtszeit",
-      "description": "Weihnachtsstern",
-      "credit": "© egiadone/Getty Images",
-      "copyright": "Weihnachtsstern (© egiadone/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Weihnachtsstern+Pflanze&form=hpcapt&filters=HpDate%3a%2220261211_2300%22",
-      "originalDate": "20261211",
-      "fullStartDate": "202612112300",
       "wallpaper": true
     }
   ]

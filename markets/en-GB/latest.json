@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-GB",
-  "fetchedAt": "2026-12-26T01:10:40.090Z",
+  "fetchedAt": "2026-12-27T00:46:50.783Z",
   "images": [
+    {
+      "id": "OHR.GreenlandAurora_EN-GB4085300570",
+      "market": "en-GB",
+      "date": "2026-12-27",
+      "title": "Where icebergs are born",
+      "description": "Aurora borealis over Ilulissat, Greenland",
+      "credit": "© nevereverro/Getty Images",
+      "copyright": "Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Ilulissat&form=hpcapt&filters=HpDate%3a%2220261227_0000%22",
+      "originalDate": "20261227",
+      "fullStartDate": "202612270000",
+      "wallpaper": true
+    },
     {
       "id": "OHR.DerbyshireSnow_EN-GB3903921341",
       "market": "en-GB",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0000%22",
       "originalDate": "20261213",
       "fullStartDate": "202612130000",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.PoinsettiaSparkle_EN-GB5331787987",
-      "market": "en-GB",
-      "date": "2026-12-12",
-      "title": "Hailing a festive favourite",
-      "description": "Poinsettia plant",
-      "credit": "© egiadone/Getty Images",
-      "copyright": "Poinsettia plant (© egiadone/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Poinsettia&form=hpcapt&filters=HpDate%3a%2220261212_0000%22",
-      "originalDate": "20261212",
-      "fullStartDate": "202612120000",
       "wallpaper": true
     }
   ]

@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-12-26T01:10:39.940Z",
+  "fetchedAt": "2026-12-27T00:46:50.635Z",
   "images": [
+    {
+      "id": "OHR.GreenlandAurora_ZH-CN4310467098",
+      "market": "zh-CN",
+      "date": "2026-12-27",
+      "title": "冰山诞生的地方",
+      "description": "北极光，伊卢利萨特上空，格陵兰岛",
+      "credit": "© nevereverro/Getty Images",
+      "copyright": "北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E4%BC%8A%E5%8D%A2%E5%88%A9%E8%90%A8%E7%89%B9&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261226",
+      "fullStartDate": "202612261600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.DerbyshireSnow_ZH-CN5725497492",
       "market": "zh-CN",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E5%86%B0%E5%B2%9B%E9%A9%AC&form=hpcapt&mkt=zh-cn",
       "originalDate": "20261212",
       "fullStartDate": "202612121600",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.PoinsettiaSparkle_ZH-CN6550906902",
-      "market": "zh-CN",
-      "date": "2026-12-12",
-      "title": "礼赞节日宠儿",
-      "description": "一品红植株",
-      "credit": "© egiadone/Getty Images",
-      "copyright": "一品红植株 (© egiadone/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E4%B8%80%E5%93%81%E7%BA%A2%E6%A4%8D%E6%A0%AA&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261211",
-      "fullStartDate": "202612111600",
       "wallpaper": true
     }
   ]

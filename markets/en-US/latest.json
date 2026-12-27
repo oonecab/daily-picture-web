@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-US",
-  "fetchedAt": "2026-12-26T01:10:40.044Z",
+  "fetchedAt": "2026-12-27T00:46:50.749Z",
   "images": [
+    {
+      "id": "OHR.DerbyshireSnow_EN-US7703222038",
+      "market": "en-US",
+      "date": "2026-12-26",
+      "title": "A breath of fresh air",
+      "description": "Peak District National Park, Derbyshire, England",
+      "credit": "© Pete Rowbottom/Getty Images",
+      "copyright": "Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Boxing+Day&form=hpcapt&filters=HpDate%3a%2220261226_0800%22",
+      "originalDate": "20261226",
+      "fullStartDate": "202612260800",
+      "wallpaper": true
+    },
     {
       "id": "OHR.LittleReindeer_EN-US1060802126",
       "market": "en-US",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=National+Poinsettia+Day&form=hpcapt&filters=HpDate%3a%2220261212_0800%22",
       "originalDate": "20261212",
       "fullStartDate": "202612120800",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.ChoptaTrek_EN-US2628208207",
-      "market": "en-US",
-      "date": "2026-12-11",
-      "title": "Celebrating nature's giants",
-      "description": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India",
-      "credit": "© anand purohit/Getty Images",
-      "copyright": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=international+mountain+day&form=hpcapt&filters=HpDate%3a%2220261211_0800%22",
-      "originalDate": "20261211",
-      "fullStartDate": "202612110800",
       "wallpaper": true
     }
   ]
