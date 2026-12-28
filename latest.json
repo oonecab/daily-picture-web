@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-12-27T00:46:50.635Z",
+  "fetchedAt": "2026-12-28T01:04:41.239Z",
   "images": [
+    {
+      "id": "OHR.GwaliorTemple_ZH-CN4486212672",
+      "market": "zh-CN",
+      "date": "2026-12-28",
+      "title": "砂岩上的雕刻",
+      "description": "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度",
+      "credit": "© ImagesofIndia/Shutterstock",
+      "copyright": "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)",
+      "sourceUrl": "https://www.bing.com/search?q=%E4%B8%AD%E5%A4%AE%E9%82%A6%E7%93%9C%E5%BB%96%E5%B0%94%E5%A0%A1&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261227",
+      "fullStartDate": "202612271600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.GreenlandAurora_ZH-CN4310467098",
       "market": "zh-CN",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E6%9C%B1%E9%A1%B6%E9%9B%80&form=hpcapt&mkt=zh-cn",
       "originalDate": "20261213",
       "fullStartDate": "202612131600",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.FourGait_ZH-CN9285391293",
-      "market": "zh-CN",
-      "date": "2026-12-13",
-      "title": "身形虽小，强健坚韧",
-      "description": "夕阳下的冰岛马",
-      "credit": "© Jude Limage/Getty Images",
-      "copyright": "夕阳下的冰岛马 (© Jude Limage/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E5%86%B0%E5%B2%9B%E9%A9%AC&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261212",
-      "fullStartDate": "202612121600",
       "wallpaper": true
     }
   ]

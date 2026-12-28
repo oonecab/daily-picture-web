@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "ja-JP",
-  "fetchedAt": "2026-12-27T00:46:50.816Z",
+  "fetchedAt": "2026-12-28T01:04:41.482Z",
   "images": [
+    {
+      "id": "OHR.GwaliorTemple_JA-JP2910081555",
+      "market": "ja-JP",
+      "date": "2026-12-28",
+      "title": "砂岩に刻まれた芸術",
+      "description": "サース・バフー寺院、グワーリヤル城、マディヤ・プラデーシュ州、インド",
+      "credit": "© ImagesofIndia/Shutterstock",
+      "copyright": "サース・バフー寺院、グワーリヤル城、マディヤ・プラデーシュ州、インド (© ImagesofIndia/Shutterstock)",
+      "sourceUrl": "https://www.bing.com/search?q=%E3%82%B0%E3%83%AF%E3%83%BC%E3%83%AA%E3%83%A4%E3%83%AB%E5%9F%8E+%E3%83%9E%E3%83%87%E3%82%A3%E3%83%A4%E3%83%BB%E3%83%97%E3%83%A9%E3%83%87%E3%83%BC%E3%82%B7%E3%83%A5%E5%B7%9E&form=hpcapt&filters=HpDate%3a%2220261227_1500%22",
+      "originalDate": "20261227",
+      "fullStartDate": "202612271500",
+      "wallpaper": true
+    },
     {
       "id": "OHR.GreenlandAurora_JA-JP2581286981",
       "market": "ja-JP",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E3%83%99%E3%83%8B%E3%83%92%E3%83%AF&form=hpcapt&filters=HpDate%3a%2220261213_1500%22",
       "originalDate": "20261213",
       "fullStartDate": "202612131500",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.FourGait_JA-JP4928603182",
-      "market": "ja-JP",
-      "date": "2026-12-13",
-      "title": "小さくてもたくましい",
-      "description": "夕暮れのアイスランドホース",
-      "credit": "© Jude Limage/Getty Images",
-      "copyright": "夕暮れのアイスランドホース (© Jude Limage/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E3%82%A2%E3%82%A4%E3%82%B9%E3%83%A9%E3%83%B3%E3%83%89%E3%83%9B%E3%83%BC%E3%82%B9&form=hpcapt&filters=HpDate%3a%2220261212_1500%22",
-      "originalDate": "20261212",
-      "fullStartDate": "202612121500",
       "wallpaper": true
     }
   ]

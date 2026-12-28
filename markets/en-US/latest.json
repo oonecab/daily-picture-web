@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-US",
-  "fetchedAt": "2026-12-27T00:46:50.749Z",
+  "fetchedAt": "2026-12-28T01:04:41.360Z",
   "images": [
+    {
+      "id": "OHR.GreenlandAurora_EN-US2568210084",
+      "market": "en-US",
+      "date": "2026-12-27",
+      "title": "Where icebergs are born",
+      "description": "Aurora borealis over Ilulissat, Greenland",
+      "credit": "© nevereverro/Getty Images",
+      "copyright": "Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Ilulissat&form=hpcapt&filters=HpDate%3a%2220261227_0800%22",
+      "originalDate": "20261227",
+      "fullStartDate": "202612270800",
+      "wallpaper": true
+    },
     {
       "id": "OHR.DerbyshireSnow_EN-US7703222038",
       "market": "en-US",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0800%22",
       "originalDate": "20261213",
       "fullStartDate": "202612130800",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.PoinsettiaSparkle_EN-US2807284454",
-      "market": "en-US",
-      "date": "2026-12-12",
-      "title": "Hailing a holiday favorite",
-      "description": "Poinsettia plant",
-      "credit": "© egiadone/Getty Images",
-      "copyright": "Poinsettia plant (© egiadone/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=National+Poinsettia+Day&form=hpcapt&filters=HpDate%3a%2220261212_0800%22",
-      "originalDate": "20261212",
-      "fullStartDate": "202612120800",
       "wallpaper": true
     }
   ]

@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "fr-FR",
-  "fetchedAt": "2026-12-27T00:46:50.881Z",
+  "fetchedAt": "2026-12-28T01:04:41.607Z",
   "images": [
+    {
+      "id": "OHR.GwaliorTemple_FR-FR1004458056",
+      "market": "fr-FR",
+      "date": "2026-12-28",
+      "title": "Sculpté dans le grès",
+      "description": "Temple de Sas Bahu, fort de Gwalior, Madhya Pradesh, Inde",
+      "credit": "© ImagesofIndia/Shutterstock",
+      "copyright": "Temple de Sas Bahu, fort de Gwalior, Madhya Pradesh, Inde (© ImagesofIndia/Shutterstock)",
+      "sourceUrl": "https://www.bing.com/search?q=Fort+de+Gwalior%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate%3a%2220261227_2300%22",
+      "originalDate": "20261227",
+      "fullStartDate": "202612272300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.GreenlandAurora_FR-FR9806698129",
       "market": "fr-FR",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=sizerin+flamm%C3%A9&form=hpcapt&filters=HpDate%3a%2220261213_2300%22",
       "originalDate": "20261213",
       "fullStartDate": "202612132300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.FourGait_FR-FR2546458116",
-      "market": "fr-FR",
-      "date": "2026-12-13",
-      "title": "Petit mais robuste",
-      "description": "Chevaux islandais au coucher de soleil",
-      "credit": "© Jude Limage/Getty Images",
-      "copyright": "Chevaux islandais au coucher de soleil (© Jude Limage/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=cheval+islandais&form=hpcapt&filters=HpDate%3a%2220261212_2300%22",
-      "originalDate": "20261212",
-      "fullStartDate": "202612122300",
       "wallpaper": true
     }
   ]

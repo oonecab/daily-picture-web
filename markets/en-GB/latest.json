@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-GB",
-  "fetchedAt": "2026-12-27T00:46:50.783Z",
+  "fetchedAt": "2026-12-28T01:04:41.419Z",
   "images": [
+    {
+      "id": "OHR.GwaliorTemple_EN-GB9648954781",
+      "market": "en-GB",
+      "date": "2026-12-28",
+      "title": "Carved in sandstone",
+      "description": "Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India",
+      "credit": "© ImagesofIndia/Shutterstock",
+      "copyright": "Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)",
+      "sourceUrl": "https://www.bing.com/search?q=Gwalior+fort%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate%3a%2220261228_0000%22",
+      "originalDate": "20261228",
+      "fullStartDate": "202612280000",
+      "wallpaper": true
+    },
     {
       "id": "OHR.GreenlandAurora_EN-GB4085300570",
       "market": "en-GB",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=redpoll&form=hpcapt&filters=HpDate%3a%2220261214_0000%22",
       "originalDate": "20261214",
       "fullStartDate": "202612140000",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.FourGait_EN-GB6155029168",
-      "market": "en-GB",
-      "date": "2026-12-13",
-      "title": "Small but sturdy",
-      "description": "Icelandic horses at sunset",
-      "credit": "© Jude Limage/Getty Images",
-      "copyright": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0000%22",
-      "originalDate": "20261213",
-      "fullStartDate": "202612130000",
       "wallpaper": true
     }
   ]
