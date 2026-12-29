@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-12-28T01:04:41.239Z",
+  "fetchedAt": "2026-12-29T03:42:05.216Z",
   "images": [
+    {
+      "id": "OHR.BoholHills_ZH-CN4967737103",
+      "market": "zh-CN",
+      "date": "2026-12-29",
+      "title": "初尝巧克力山",
+      "description": "巧克力山，薄荷岛，菲律宾",
+      "credit": "© Maciej Rutkowski/Getty Images",
+      "copyright": "巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E8%8F%B2%E5%BE%8B%E5%AE%BE%E8%96%84%E8%8D%B7%E5%B2%9B%E5%B7%A7%E5%85%8B%E5%8A%9B%E5%B1%B1&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261228",
+      "fullStartDate": "202612281600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.GwaliorTemple_ZH-CN4486212672",
       "market": "zh-CN",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E6%8B%89%E8%8A%AC%E7%BA%B3%E5%B3%A1%E8%B0%B7%E5%9C%A3%E8%AF%9E%E9%9B%86%E5%B8%82&form=hpcapt&mkt=zh-cn",
       "originalDate": "20261214",
       "fullStartDate": "202612141600",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.CarduelisFlammea_ZH-CN6704504459",
-      "market": "zh-CN",
-      "date": "2026-12-14",
-      "title": "观鸟爱好者，集合！",
-      "description": "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国",
-      "credit": "© Marie Read/Minden Pictures",
-      "copyright": "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)",
-      "sourceUrl": "https://www.bing.com/search?q=%E6%9C%B1%E9%A1%B6%E9%9B%80&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261213",
-      "fullStartDate": "202612131600",
       "wallpaper": true
     }
   ]

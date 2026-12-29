@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-28T01:04:41.549Z",
+  "fetchedAt": "2026-12-29T03:42:05.446Z",
   "images": [
+    {
+      "id": "OHR.BoholHills_DE-DE8844680409",
+      "market": "de-DE",
+      "date": "2026-12-29",
+      "title": "Hügel aus Schokolade",
+      "description": "Die Chocolate Hills auf Bohol, Philippinen",
+      "credit": "© Maciej Rutkowski/Getty Images",
+      "copyright": "Die Chocolate Hills auf Bohol, Philippinen (© Maciej Rutkowski/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Chocolate+Hills%2c+Bohol%2c+Philippinen&form=hpcapt&filters=HpDate%3a%2220261228_2300%22",
+      "originalDate": "20261228",
+      "fullStartDate": "202612282300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.GwaliorTemple_DE-DE9630445365",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Weihnachtsmarkt+Ravennaschlucht&form=hpcapt&filters=HpDate%3a%2220261214_2300%22",
       "originalDate": "20261214",
       "fullStartDate": "202612142300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.CarduelisFlammea_DE-DE7388054400",
-      "market": "de-DE",
-      "date": "2026-12-14",
-      "title": "Gefiederter Besuch",
-      "description": "Ein Birkenzeisig auf einem Erlenzweig während eines Schneesturms in New York, USA",
-      "credit": "© Marie Read/Minden Pictures",
-      "copyright": "Ein Birkenzeisig auf einem Erlenzweig während eines Schneesturms in New York, USA (© Marie Read/Minden Pictures)",
-      "sourceUrl": "https://www.bing.com/search?q=Birkenzeisig&form=hpcapt&filters=HpDate%3a%2220261213_2300%22",
-      "originalDate": "20261213",
-      "fullStartDate": "202612132300",
       "wallpaper": true
     }
   ]
