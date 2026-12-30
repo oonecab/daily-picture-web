@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-GB",
-  "fetchedAt": "2026-12-29T03:42:05.361Z",
+  "fetchedAt": "2026-12-30T01:52:24.619Z",
   "images": [
+    {
+      "id": "OHR.CastleCalascio_EN-GB5823508267",
+      "market": "en-GB",
+      "date": "2026-12-30",
+      "title": "A fortress in the sky",
+      "description": "Rocca Calascio castle, Abruzzo, Italy",
+      "credit": "© Robert Harding/Adobe Stock",
+      "copyright": "Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)",
+      "sourceUrl": "https://www.bing.com/search?q=Rocca+Calascio+castle%2c+L%27Aquila%2c+Abruzzo&form=hpcapt&filters=HpDate%3a%2220261230_0000%22",
+      "originalDate": "20261230",
+      "fullStartDate": "202612300000",
+      "wallpaper": true
+    },
     {
       "id": "OHR.BoholHills_EN-GB4248363253",
       "market": "en-GB",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261216_0000%22",
       "originalDate": "20261216",
       "fullStartDate": "202612160000",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.BlackForest_EN-GB4434009711",
-      "market": "en-GB",
-      "date": "2026-12-15",
-      "title": "Aglow in the Black Forest",
-      "description": "Christmas market in the Ravenna Gorge, Black Forest, Germany",
-      "credit": "© Arnulf Hettrich/Getty Images",
-      "copyright": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=hpcapt&filters=HpDate%3a%2220261215_0000%22",
-      "originalDate": "20261215",
-      "fullStartDate": "202612150000",
       "wallpaper": true
     }
   ]

@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "ja-JP",
-  "fetchedAt": "2026-12-29T03:42:05.403Z",
+  "fetchedAt": "2026-12-30T01:52:24.670Z",
   "images": [
+    {
+      "id": "OHR.CastleCalascio_JA-JP4189662700",
+      "market": "ja-JP",
+      "date": "2026-12-30",
+      "title": "天空にそびえる城塞",
+      "description": "ロッカ・カラーショ城、アブルッツォ州、イタリア",
+      "credit": "© Robert Harding/Adobe Stock",
+      "copyright": "ロッカ・カラーショ城、アブルッツォ州、イタリア (© Robert Harding/Adobe Stock)",
+      "sourceUrl": "https://www.bing.com/search?q=%E3%83%AD%E3%83%83%E3%82%AB%E3%83%BB%E3%82%AB%E3%83%A9%E3%83%BC%E3%82%B7%E3%83%A7%E5%9F%8E+%E3%83%A9%E3%82%AF%E3%82%A4%E3%83%A9+%E3%82%A2%E3%83%96%E3%83%AB%E3%83%83%E3%83%84%E3%82%A9%E5%B7%9E&form=hpcapt&filters=HpDate%3a%2220261229_1500%22",
+      "originalDate": "20261229",
+      "fullStartDate": "202612291500",
+      "wallpaper": true
+    },
     {
       "id": "OHR.BoholHills_JA-JP3251130810",
       "market": "ja-JP",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%A5%E3%82%AB&form=hpcapt&filters=HpDate%3a%2220261215_1500%22",
       "originalDate": "20261215",
       "fullStartDate": "202612151500",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.BlackForest_JA-JP5336373925",
-      "market": "ja-JP",
-      "date": "2026-12-15",
-      "title": "光に包まれる黒い森",
-      "description": "ラヴェンナ渓谷のクリスマスマーケット、シュヴァルツヴァルト、ドイツ",
-      "credit": "© Arnulf Hettrich/Getty Images",
-      "copyright": "ラヴェンナ渓谷のクリスマスマーケット、シュヴァルツヴァルト、ドイツ (© Arnulf Hettrich/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E3%83%A9%E3%83%B4%E3%82%A7%E3%83%B3%E3%83%8A%E6%B8%93%E8%B0%B7+%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88&form=hpcapt&filters=HpDate%3a%2220261214_1500%22",
-      "originalDate": "20261214",
-      "fullStartDate": "202612141500",
       "wallpaper": true
     }
   ]
