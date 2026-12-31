@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "ja-JP",
-  "fetchedAt": "2026-12-30T01:52:24.670Z",
+  "fetchedAt": "2026-12-31T01:42:50.523Z",
   "images": [
+    {
+      "id": "OHR.LondonNYE_JA-JP4365105791",
+      "market": "ja-JP",
+      "date": "2026-12-31",
+      "title": "2026年、ありがとう！",
+      "description": "大晦日の深夜0時を迎えたビッグ・ベン、ロンドン、イングランド",
+      "credit": "© oversnap/Getty Images",
+      "copyright": "大晦日の深夜0時を迎えたビッグ・ベン、ロンドン、イングランド (© oversnap/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E5%A4%A7%E6%99%A6%E6%97%A5&form=hpcapt&filters=HpDate%3a%2220261230_1500%22",
+      "originalDate": "20261230",
+      "fullStartDate": "202612301500",
+      "wallpaper": true
+    },
     {
       "id": "OHR.CastleCalascio_JA-JP4189662700",
       "market": "ja-JP",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E5%8F%AA%E8%A6%8B%E7%B7%9A+%E6%97%A5%E6%9C%AC&form=hpcapt&filters=HpDate%3a%2220261216_1500%22",
       "originalDate": "20261216",
       "fullStartDate": "202612161500",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.Pokljuka_JA-JP0642522909",
-      "market": "ja-JP",
-      "date": "2026-12-16",
-      "title": "雪山を染める朝の光",
-      "description": "朝日に照らされるトウヒの森と山々、ポクリュカ、スロベニア",
-      "credit": "© 24K-Production/Alamy",
-      "copyright": "朝日に照らされるトウヒの森と山々、ポクリュカ、スロベニア (© 24K-Production/Alamy)",
-      "sourceUrl": "https://www.bing.com/search?q=%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%A5%E3%82%AB&form=hpcapt&filters=HpDate%3a%2220261215_1500%22",
-      "originalDate": "20261215",
-      "fullStartDate": "202612151500",
       "wallpaper": true
     }
   ]

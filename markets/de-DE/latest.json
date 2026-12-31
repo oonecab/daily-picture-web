@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-30T01:52:24.738Z",
+  "fetchedAt": "2026-12-31T01:42:50.552Z",
   "images": [
+    {
+      "id": "OHR.LondonNYE_DE-DE7304061780",
+      "market": "de-DE",
+      "date": "2026-12-31",
+      "title": "Lebe wohl 2026!",
+      "description": "Big Ben um Mitternacht zu Silvester, London, England",
+      "credit": "© oversnap/Getty Images",
+      "copyright": "Big Ben um Mitternacht zu Silvester, London, England (© oversnap/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=Silvester&form=hpcapt&filters=HpDate%3a%2220261230_2300%22",
+      "originalDate": "20261230",
+      "fullStartDate": "202612302300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.CastleCalascio_DE-DE8947920083",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Tadami+Bahnlinie+Japan&form=hpcapt&filters=HpDate%3a%2220261216_2300%22",
       "originalDate": "20261216",
       "fullStartDate": "202612162300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.Pokljuka_DE-DE2443966192",
-      "market": "de-DE",
-      "date": "2026-12-16",
-      "title": "Schnee und Alpenglühen",
-      "description": "Fichtenwald und Berge bei Sonnenaufgang, Pokljuka, Slowenien",
-      "credit": "© 24K-Production/Alamy",
-      "copyright": "Fichtenwald und Berge bei Sonnenaufgang, Pokljuka, Slowenien (© 24K-Production/Alamy)",
-      "sourceUrl": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261215_2300%22",
-      "originalDate": "20261215",
-      "fullStartDate": "202612152300",
       "wallpaper": true
     }
   ]

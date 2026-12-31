@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "zh-CN",
-  "fetchedAt": "2026-12-30T01:52:24.453Z",
+  "fetchedAt": "2026-12-31T01:42:50.404Z",
   "images": [
+    {
+      "id": "OHR.LondonNYE_ZH-CN5407461757",
+      "market": "zh-CN",
+      "date": "2026-12-31",
+      "title": "再见，2026！",
+      "description": "跨年夜午夜的大本钟，伦敦，英格兰",
+      "credit": "© oversnap/Getty Images",
+      "copyright": "跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E8%B7%A8%E5%B9%B4%E5%A4%9C&form=hpcapt&mkt=zh-cn",
+      "originalDate": "20261230",
+      "fullStartDate": "202612301600",
+      "wallpaper": true
+    },
     {
       "id": "OHR.CastleCalascio_ZH-CN6979266451",
       "market": "zh-CN",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E6%97%A5%E6%9C%AC%E5%8F%AA%E8%A7%81%E7%BA%BF&form=hpcapt&mkt=zh-cn",
       "originalDate": "20261216",
       "fullStartDate": "202612161600",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.Pokljuka_ZH-CN4637610167",
-      "market": "zh-CN",
-      "date": "2026-12-16",
-      "title": "白雪与山辉",
-      "description": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚",
-      "credit": "© 24K-Production/Alamy",
-      "copyright": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)",
-      "sourceUrl": "https://www.bing.com/search?q=%E6%B3%A2%E5%85%8B%E5%8D%A2%E5%8D%A1&form=hpcapt&mkt=zh-cn",
-      "originalDate": "20261215",
-      "fullStartDate": "202612151600",
       "wallpaper": true
     }
   ]
