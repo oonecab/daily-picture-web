@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "de-DE",
-  "fetchedAt": "2026-12-31T01:42:50.552Z",
+  "fetchedAt": "2027-01-01T01:54:31.398Z",
   "images": [
+    {
+      "id": "OHR.TreeLions_DE-DE4915515039",
+      "market": "de-DE",
+      "date": "2027-01-01",
+      "title": "Ein ruhiger Start",
+      "description": "Löwen beim Ausruhen auf einem Baum, Serengeti-Nationalpark, Tansania",
+      "credit": "© Photoservice/Getty Images Plus",
+      "copyright": "Löwen beim Ausruhen auf einem Baum, Serengeti-Nationalpark, Tansania (© Photoservice/Getty Images Plus)",
+      "sourceUrl": "https://www.bing.com/search?q=Neujahrstag&form=hpcapt&filters=HpDate%3a%2220261231_2300%22",
+      "originalDate": "20261231",
+      "fullStartDate": "202612312300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.LondonNYE_DE-DE7304061780",
       "market": "de-DE",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Porto+Venere%2c+La+Spezia%2c+Italien&form=hpcapt&filters=HpDate%3a%2220261217_2300%22",
       "originalDate": "20261217",
       "fullStartDate": "202612172300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.TadamiLineTrain_DE-DE3355004954",
-      "market": "de-DE",
-      "date": "2026-12-17",
-      "title": "Eine malerische Strecke",
-      "description": "Erste Tadami-Brücke, Präfektur Fukushima, Japan",
-      "credit": "© iStock/Getty Images Plus",
-      "copyright": "Erste Tadami-Brücke, Präfektur Fukushima, Japan (© iStock/Getty Images Plus)",
-      "sourceUrl": "https://www.bing.com/search?q=Tadami+Bahnlinie+Japan&form=hpcapt&filters=HpDate%3a%2220261216_2300%22",
-      "originalDate": "20261216",
-      "fullStartDate": "202612162300",
       "wallpaper": true
     }
   ]

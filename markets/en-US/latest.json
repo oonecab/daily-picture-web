@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-US",
-  "fetchedAt": "2026-12-31T01:42:50.479Z",
+  "fetchedAt": "2027-01-01T01:54:31.224Z",
   "images": [
+    {
+      "id": "OHR.LondonNYE_EN-US8154555850",
+      "market": "en-US",
+      "date": "2026-12-31",
+      "title": "Goodbye 2026!",
+      "description": "Big Ben at midnight on New Year's Eve, London, England",
+      "credit": "© oversnap/Getty Images",
+      "copyright": "Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=New+Year%27s+Eve&form=hpcapt&filters=HpDate%3a%2220261231_0800%22",
+      "originalDate": "20261231",
+      "fullStartDate": "202612310800",
+      "wallpaper": true
+    },
     {
       "id": "OHR.CastleCalascio_EN-US8069987053",
       "market": "en-US",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261217_0800%22",
       "originalDate": "20261217",
       "fullStartDate": "202612170800",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.Pokljuka_EN-US7749486814",
-      "market": "en-US",
-      "date": "2026-12-16",
-      "title": "Snow and alpenglow",
-      "description": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia",
-      "credit": "© 24K-Production/Alamy",
-      "copyright": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)",
-      "sourceUrl": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261216_0800%22",
-      "originalDate": "20261216",
-      "fullStartDate": "202612160800",
       "wallpaper": true
     }
   ]

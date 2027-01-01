@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-GB",
-  "fetchedAt": "2026-12-31T01:42:50.501Z",
+  "fetchedAt": "2027-01-01T01:54:31.281Z",
   "images": [
+    {
+      "id": "OHR.TreeLions_EN-GB1743366444",
+      "market": "en-GB",
+      "date": "2027-01-01",
+      "title": "New Year naps",
+      "description": "Lions resting in a tree, Serengeti National Park, Tanzania",
+      "credit": "© Photoservice/Getty Images Plus",
+      "copyright": "Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)",
+      "sourceUrl": "https://www.bing.com/search?q=New+Year%27s+Day&form=hpcapt&filters=HpDate%3a%2220270101_0000%22",
+      "originalDate": "20270101",
+      "fullStartDate": "202701010000",
+      "wallpaper": true
+    },
     {
       "id": "OHR.LondonNYE_EN-GB4428693194",
       "market": "en-GB",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0000%22",
       "originalDate": "20261218",
       "fullStartDate": "202612180000",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.TadamiLineTrain_EN-GB9947420568",
-      "market": "en-GB",
-      "date": "2026-12-17",
-      "title": "Taking the scenic route",
-      "description": "First Tadami River Bridge, Fukushima Prefecture, Japan",
-      "credit": "© iStock/Getty Images Plus",
-      "copyright": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
-      "sourceUrl": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261217_0000%22",
-      "originalDate": "20261217",
-      "fullStartDate": "202612170000",
       "wallpaper": true
     }
   ]
