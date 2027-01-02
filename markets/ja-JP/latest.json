@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "ja-JP",
-  "fetchedAt": "2027-01-01T01:54:31.340Z",
+  "fetchedAt": "2027-01-02T01:58:51.454Z",
   "images": [
+    {
+      "id": "OHR.BlancMassif_JA-JP4980002255",
+      "market": "ja-JP",
+      "date": "2027-01-02",
+      "title": "湖面に映るアルプスの峰々",
+      "description": "シェズリー湖に映るモンブラン山群、シャモニー、オート・サヴォワ県、フランス",
+      "credit": "© Roberto Moiola/Getty Images",
+      "copyright": "シェズリー湖に映るモンブラン山群、シャモニー、オート・サヴォワ県、フランス (© Roberto Moiola/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=%E3%83%A2%E3%83%B3%E3%83%96%E3%83%A9%E3%83%B3%E5%B1%B1%E7%BE%A4+%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9&form=hpcapt&filters=HpDate%3a%2220270101_1500%22",
+      "originalDate": "20270101",
+      "fullStartDate": "202701011500",
+      "wallpaper": true
+    },
     {
       "id": "OHR.TreeLions_JA-JP8070279782",
       "market": "ja-JP",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=%E3%83%91%E3%83%B3%E3%83%80&form=hpcapt&filters=HpDate%3a%2220261218_1500%22",
       "originalDate": "20261218",
       "fullStartDate": "202612181500",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.PortoVenere_JA-JP6027701917",
-      "market": "ja-JP",
-      "date": "2026-12-18",
-      "title": "詩人を魅了した港町",
-      "description": "ポルトヴェーネレ、ラ・スペツィア、イタリア",
-      "credit": "© Sean Pavone/Getty Images",
-      "copyright": "ポルトヴェーネレ、ラ・スペツィア、イタリア (© Sean Pavone/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=%E3%83%9D%E3%83%AB%E3%83%88%E3%83%B4%E3%82%A7%E3%83%BC%E3%83%8D%E3%83%AC+%E3%83%A9%E3%83%BB%E3%82%B9%E3%83%9A%E3%83%84%E3%82%A3%E3%82%A2+%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2&form=hpcapt&filters=HpDate%3a%2220261217_1500%22",
-      "originalDate": "20261217",
-      "fullStartDate": "202612171500",
       "wallpaper": true
     }
   ]

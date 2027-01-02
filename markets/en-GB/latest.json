@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "en-GB",
-  "fetchedAt": "2027-01-01T01:54:31.281Z",
+  "fetchedAt": "2027-01-02T01:58:51.430Z",
   "images": [
+    {
+      "id": "OHR.BlancMassif_EN-GB4682231817",
+      "market": "en-GB",
+      "date": "2027-01-02",
+      "title": "Stand tall and reflect",
+      "description": "Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France",
+      "credit": "© Roberto Moiola/Getty Images",
+      "copyright": "Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France (© Roberto Moiola/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=mont+blanc+massif+france&form=hpcapt&filters=HpDate%3a%2220270102_0000%22",
+      "originalDate": "20270102",
+      "fullStartDate": "202701020000",
+      "wallpaper": true
+    },
     {
       "id": "OHR.TreeLions_EN-GB1743366444",
       "market": "en-GB",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=giant+pandas&form=hpcapt&filters=HpDate%3a%2220261219_0000%22",
       "originalDate": "20261219",
       "fullStartDate": "202612190000",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.PortoVenere_EN-GB4163386040",
-      "market": "en-GB",
-      "date": "2026-12-18",
-      "title": "The glow of inspiration",
-      "description": "Porto Venere, La Spezia, Italy",
-      "credit": "© Sean Pavone/Getty Images",
-      "copyright": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0000%22",
-      "originalDate": "20261218",
-      "fullStartDate": "202612180000",
       "wallpaper": true
     }
   ]

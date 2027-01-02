@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "market": "fr-FR",
-  "fetchedAt": "2027-01-01T01:54:31.454Z",
+  "fetchedAt": "2027-01-02T01:58:51.494Z",
   "images": [
+    {
+      "id": "OHR.BlancMassif_FR-FR9684756032",
+      "market": "fr-FR",
+      "date": "2027-01-02",
+      "title": "En grande réflection",
+      "description": "Massif du Mont-Blanc et lacs des Cheserys, Chamonix, Haute Savoie",
+      "credit": "© Roberto Moiola/Getty Images",
+      "copyright": "Massif du Mont-Blanc et lacs des Cheserys, Chamonix, Haute Savoie (© Roberto Moiola/Getty Images)",
+      "sourceUrl": "https://www.bing.com/search?q=le+mont+blanc&form=hpcapt&filters=HpDate%3a%2220270101_2300%22",
+      "originalDate": "20270101",
+      "fullStartDate": "202701012300",
+      "wallpaper": true
+    },
     {
       "id": "OHR.TreeLions_FR-FR1396262380",
       "market": "fr-FR",
@@ -183,19 +196,6 @@
       "sourceUrl": "https://www.bing.com/search?q=panda+g%C3%A9ant&form=hpcapt&filters=HpDate%3a%2220261218_2300%22",
       "originalDate": "20261218",
       "fullStartDate": "202612182300",
-      "wallpaper": true
-    },
-    {
-      "id": "OHR.PortoVenere_FR-FR2895931220",
-      "market": "fr-FR",
-      "date": "2026-12-18",
-      "title": "Lueur d'inspiration",
-      "description": "Porto Venere, La Spezia, Italie",
-      "credit": "© Sean Pavone/Getty Images",
-      "copyright": "Porto Venere, La Spezia, Italie (© Sean Pavone/Getty Images)",
-      "sourceUrl": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italie&form=hpcapt&filters=HpDate%3a%2220261217_2300%22",
-      "originalDate": "20261217",
-      "fullStartDate": "202612172300",
       "wallpaper": true
     }
   ]
